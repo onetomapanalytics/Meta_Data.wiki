@@ -1,4 +1,4 @@
-
+[EIG DCI](https://github.com/onetomapanalytics/Meta_Data/wiki/EIG-DCI---Economic-Innovation-Group-Distressed-Communities-Index-Data) - Data dictionary
 
 | **Category **           | **Variable Name **                                  | **Level of Geography** |
 |-------------------------|-----------------------------------------------------|------------------------|
@@ -37,3 +37,5 @@
 | Demographic Information | Majority-Minority Dummy                             | All                    |
 | Demographic Information | % of 25+ population w/ Bachelor’s degree or higher  | All                    |
 | Demographic Information | % of the Population Foreign-Born                    | All                    |
+
+[EIG DCI](https://github.com/onetomapanalytics/Meta_Data/wiki/EIG-DCI---Economic-Innovation-Group-Distressed-Communities-Index-Data) - Data dictionary
