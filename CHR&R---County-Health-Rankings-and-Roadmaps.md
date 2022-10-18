@@ -46,9 +46,10 @@
 
 - Enrichment of the dataset by linking the CHR&R with another dataset using geolocation data, such as VA administrative data ([24](https://pubmed.ncbi.nlm.nih.gov/33976080)); the Area Health Resources Files (AHRF) ([25](https://pubmed.ncbi.nlm.nih.gov/33976080), [26](https://pubmed.ncbi.nlm.nih.gov/27766625), [27](https://pubmed.ncbi.nlm.nih.gov/27374209)); New York state Community Health Indicator Reports ([28](https://pubmed.ncbi.nlm.nih.gov/34842926)); U.S. Census Bureau ([29](https://pubmed.ncbi.nlm.nih.gov/28688726), [30](https://pubmed.ncbi.nlm.nih.gov/27834244), [31](https://pubmed.ncbi.nlm.nih.gov/31026030)); National Center for Health Statistics ([32](https://pubmed.ncbi.nlm.nih.gov/26256684)); Behavioral Risk Factor Surveillance System ([32](https://pubmed.ncbi.nlm.nih.gov/26256684), [33](https://pubmed.ncbi.nlm.nih.gov/30646196)); Medicaid analytic eXtract files ([26](https://pubmed.ncbi.nlm.nih.gov/27766625)); American Hospital Association (AHA) annual survey ([34](https://pubmed.ncbi.nlm.nih.gov/32249423)); Hospital Inpatient Prospective Payment System (IPPS) data ([34](https://pubmed.ncbi.nlm.nih.gov/32249423)); CMS Hospital Compare ([34](https://pubmed.ncbi.nlm.nih.gov/32249423)); National Center for Health Statistics, Health Resources and Services Administration, and Centers for Disease Control and Prevention ([35](36083583)); National Association of County and City Health Officials ([36](https://pubmed.ncbi.nlm.nih.gov/26469657)); Medicare Current Beneficiary Survey ([37](https://pubmed.ncbi.nlm.nih.gov/28800000)); Food Environment Atlas Data File ([27](https://pubmed.ncbi.nlm.nih.gov/27374209)); Internal Revenue Service ([38](https://pubmed.ncbi.nlm.nih.gov/25790412))
 
-<!-- ## Data dictionary
 
-[Link to the dictionary](add) -->
+## Data dictionary
+
+To access the data dictionary, click [here](https://github.com/onetomapanalytics/Meta_Data/wiki/CHR&R---Data-dictionary)
 
 
 ## Variable categories 
