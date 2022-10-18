@@ -1,4 +1,4 @@
-[FL AHCA]() - Data dictionary
+[FL AHCA](https://github.com/onetomapanalytics/Meta_Data/wiki/FL-AHCA---Florida-Agency-for-Healthcare-Administration-database) - Data dictionary
 
 | **ITEM** | **DATA ELEMENTS**                                                           | **FILE COLUMN HEADING**   | **COMMENTS**          |
 |----------|-----------------------------------------------------------------------------|---------------------------|-----------------------|
@@ -1287,3 +1287,5 @@ HIPAA NPI implementation date.
 9999999999 – For military physicians, medical residents or individuals not required to
 obtain an NPI number.
 ```
+
+[FL AHCA](https://github.com/onetomapanalytics/Meta_Data/wiki/FL-AHCA---Florida-Agency-for-Healthcare-Administration-database) - Data dictionary
