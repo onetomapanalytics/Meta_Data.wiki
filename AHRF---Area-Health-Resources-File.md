@@ -36,7 +36,7 @@
 
 ## Data dictionary
 
-To access the data dictionaries, click <!--[here]() for county level and--> [here](https://github.com/onetomapanalytics/Meta_Data/wiki/AHRF---State-and-national-level-data-dictionary) for state and national level.
+To access the data dictionaries, click [here](https://github.com/onetomapanalytics/Meta_Data/wiki/AHRF---County-level-data-dictionary) for county level and [here](https://github.com/onetomapanalytics/Meta_Data/wiki/AHRF---State-and-national-level-data-dictionary) for state and national level.
 
 
 ## Variable categories 
