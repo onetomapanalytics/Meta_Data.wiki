@@ -34,10 +34,9 @@
 
 - Enrichment of the dataset by linking the AHRF with another dataset using FIPS codes, such as the Medicare claims ([1](https://pubmed.ncbi.nlm.nih.gov/33006158), [11](https://pubmed.ncbi.nlm.nih.gov/29135773)), Medicaid Analytic Extract ([8](https://pubmed.ncbi.nlm.nih.gov/32438480/)), VA health facility information from the Department of Veterans Affairs ([10](https://pubmed.ncbi.nlm.nih.gov/27957733)), Health and Retirement Study (HRS) ([14](https://pubmed.ncbi.nlm.nih.gov/30246337/)), US Census Bureau ([15](https://pubmed.ncbi.nlm.nih.gov/26565526)), and a combination of several datasets ([16](https://pubmed.ncbi.nlm.nih.gov/36054521))
 
-<!--
 ## Data dictionary
 
-To access the data dictionary, click [here]() for county level and [here]() for state and national level.-->
+To access the data dictionaries, click <!--[here]() for county level and--> [here](https://github.com/onetomapanalytics/Meta_Data/wiki/AHRF---State-and-national-level-data-dictionary) for state and national level.
 
 
 ## Variable categories 
