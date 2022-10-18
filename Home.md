@@ -3,3 +3,4 @@ Welcome to the Onetomap metadata wiki! Below is a list of healthcare datasets th
 * [[AHA - American Hospital Association Annual Survey database]]
 * [[AHRF - Area Health Resources File]]
 * [[CHRR - County Health Rankings and Roadmaps]]
+* [[EIG DCI - Economic Innovation Group Distressed Communities Index Data]]
