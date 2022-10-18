@@ -49,7 +49,7 @@
 
 ## Data dictionary
 
-To access the data dictionary, click [here](https://github.com/onetomapanalytics/Meta_Data/wiki/CHR&R---Data-dictionary)
+To access the data dictionary, click [here](https://github.com/onetomapanalytics/Meta_Data/wiki/CHRR---Data-dictionary)
 
 
 ## Variable categories 
