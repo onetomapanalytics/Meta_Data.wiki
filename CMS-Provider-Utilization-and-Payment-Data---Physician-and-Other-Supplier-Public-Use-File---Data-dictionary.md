@@ -1,4 +1,4 @@
-[CMS Physician and Other Supplier Public Use File]() data dictionary
+[CMS Physician and Other Supplier Public Use File](https://github.com/onetomapanalytics/Meta_Data/wiki/CMS-Provider-Utilization-and-Payment-Data---Physician-and-Other-Supplier-Public-Use-Files) data dictionary
 
 **APPENDIX A – Physician and Other Supplier PUF File Attributes**
 
@@ -109,3 +109,5 @@
 | beneficiary_cc_schiot_percent    | Num        | 8          | Percent_(%)_of_Beneficiaries_Identified_With_Schizophrenia_/_Other_Psychotic_Disorders | 2012                     |
 | beneficiary_cc_strk_percent      | Num        | 8          | Percent_(%)_of_Beneficiaries_Identified_With_Stroke                                    | 2012                     |
 | Beneficiary_Average_Risk_Score   | Num        | 8          | Average_HCC_Risk_Score_of_Beneficiaries                                                | 2012                     |
+
+[CMS Physician and Other Supplier Public Use File](https://github.com/onetomapanalytics/Meta_Data/wiki/CMS-Provider-Utilization-and-Payment-Data---Physician-and-Other-Supplier-Public-Use-Files) data dictionary
