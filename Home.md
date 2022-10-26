@@ -8,3 +8,4 @@ Welcome to the Onetomap metadata wiki! Below is a list of healthcare datasets th
 * [[EIG DCI - Economic Innovation Group Distressed Communities Index Data]]
 * [[FL AHCA - Florida Agency for Healthcare Administration database]]
 * [[NTDB - National Trauma Data Bank (TQP - Trauma Quality Program)]]
+* [[HIMSS IT Data - Healthcare Information and Management Systems Society]]
