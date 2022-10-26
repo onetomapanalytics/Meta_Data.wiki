@@ -1,4 +1,4 @@
-N3C - Data dictionary
+[N3C](https://github.com/onetomapanalytics/Meta_Data/wiki/N3C---National-COVID-Cohort-Collaborative) - Data dictionary
 
 **1. PERSON**
 The person domain contains records that uniquely identify each patient in the source data who is time at-risk to have clinical observations recorded within the source systems. Each person record has associated demographic attributes which are assumed to be constant for the patient throughout the course of their periods of observation. All other patient-related data domains have a foreign-key reference to the person domain.
@@ -361,3 +361,5 @@ The Provider table contains a list of uniquely identified health care providers.
 * Providers are not duplicated in the table.
 * Valid Specialty Concepts for both the test (measurement_concept_id) belong to the "Provider" domain. The Specialty Concepts are based on the CDC specialty classification.
 * This table is used to represent fixed relationship between Providers and Care Sites. Providers are also linked to Care Sites through Condition, Procedure and Visit records
+
+[N3C](https://github.com/onetomapanalytics/Meta_Data/wiki/N3C---National-COVID-Cohort-Collaborative) - Data dictionary
