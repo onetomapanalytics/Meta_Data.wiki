@@ -1,4 +1,4 @@
-[HIMSS]() - Data dictionary
+[HIMSS](https://github.com/onetomapanalytics/Meta_Data/wiki/HIMSS-IT-Data---Healthcare-Information-and-Management-Systems-Society) - Data dictionary
 
 **Tables description:**
 
@@ -729,3 +729,4 @@
 | WirelessVendor                                                            | VendorId                         | int               | Number/Long Integer  | Unique identification number for vendor                                                                                                                                                                                                                                                                             |
 | WirelessVendor                                                            | VendorName                       | varchar           | Text                 | The name of the vendor used for the type of wireless technology                                                                                                                                                                                                                                                     |
 
+[HIMSS](https://github.com/onetomapanalytics/Meta_Data/wiki/HIMSS-IT-Data---Healthcare-Information-and-Management-Systems-Society) - Data dictionary
