@@ -1,4 +1,4 @@
-[HCUP KID]() - Data dictionary
+[HCUP KID](https://github.com/onetomapanalytics/Meta_Data/wiki/HCUP-KID---Healthcare-Cost-and-Utilization-Project,-Kids-Inpatient-Database) - Data dictionary
 
 | **HCUP Data Element**   | **Descriptive Title**                                                                                            | **Years**                                      | **File(s)**                              |
 |-------------------------|------------------------------------------------------------------------------------------------------------------|------------------------------------------------|------------------------------------------|
@@ -231,3 +231,6 @@
 
 
 Note: Data elements change frequently, and are only current as of the date generated.
+Abbreviations: DX, diagnosis; PR, procedure; Q1, discharge quarter 1; Q3, discharge quarter 3; Q4, discharge quarter 4.
+
+[HCUP KID](https://github.com/onetomapanalytics/Meta_Data/wiki/HCUP-KID---Healthcare-Cost-and-Utilization-Project,-Kids-Inpatient-Database) - Data dictionary
