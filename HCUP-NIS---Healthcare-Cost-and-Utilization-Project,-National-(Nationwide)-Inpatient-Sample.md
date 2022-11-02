@@ -12,7 +12,7 @@
 1. *Date range* - <!-- @todo later add 2011 - 2014 --> 2017 - 2019 
 1. *Geolocation data* - hospital region, hospital, and patient urban-rural code
 1. *Dates* -  Year; admission weekday and month; discharge quarter
-1. *Hospital identifiers* - NIS hospital number; 2011: AHA hospital identifier <!-- 1. *Physicians identifiers* --> <!-- 1. *Longitudinal tracking* - --> <!-- categories: Track patients within hospitals, Track patients across hospitals, Track providers --> 
+1. *Hospital identifiers* - NIS hospital number <!-- 1. *Physicians identifiers* --> <!-- 1. *Longitudinal tracking* - --> <!-- categories: Track patients within hospitals, Track patients across hospitals, Track providers --> 
 1. *Financial variables* - Contains charge information and provides supplemental files containing cost-to-charge ratios
 1. *Clinical areas of interest* - all <!-- 1. *Number of records* - -->
 1. *Variables that are uniquely present in this dataset* - NIS is the largest publicly available all-payer inpatient healthcare database designed to produce U.S. regional and national estimates of inpatient utilization, access, cost, quality, and outcomes. Its adjusted estimates cover more than 97 percent of the U.S. population. 
