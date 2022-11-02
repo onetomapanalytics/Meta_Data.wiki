@@ -1,4 +1,4 @@
-[HCUP NIS]() - Data dictionary
+[HCUP NIS](https://github.com/onetomapanalytics/Meta_Data/wiki/HCUP-NIS---Healthcare-Cost-and-Utilization-Project%2C-National-%28Nationwide%29-Inpatient-Sample) - Data dictionary
 
 | **HCUP Data Element**   | **Descriptive Title**                                                                                            | **Years**               | **File(s) for years other than 2015**                                          | **File(s) in 2015**                                          |
 |-------------------------|------------------------------------------------------------------------------------------------------------------|-------------------------|--------------------------------------------------------------------------------|--------------------------------------------------------------|
@@ -240,3 +240,5 @@ Note: Data elements change frequently and are only current as of the date genera
 Abbreviations: DX, diagnosis; PR, procedure; Q1, discharge quarter 1; Q3, discharge quarter 3; Q4, discharge quarter 4.
 
 *Beginning with 2017, external cause codes are at the end of the ICD-10-CM diagnosis array.
+
+[HCUP NIS](https://github.com/onetomapanalytics/Meta_Data/wiki/HCUP-NIS---Healthcare-Cost-and-Utilization-Project%2C-National-%28Nationwide%29-Inpatient-Sample) - Data dictionary
