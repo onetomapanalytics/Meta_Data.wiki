@@ -9,7 +9,7 @@
 1. *Data level* - Patient level, but includes a hospital-level file
 1. *Geographic location of the data collection sites* - United States
 1. *Sponsor, manager, or home institution* - Agency for Healthcare Research and Quality's (AHRQ)
-1. *Date range* - 2006, 2009, and 2012 **Team, please confirm.** 
+1. *Date range* - 2006, 2009, and 2012
 1. *Geolocation data* -  2006 and 2009: hospital state postal code, modified FIPS state/county code, urban/rural code, region, zip code and address from AHA Annual Survey; 2012: location (urban/rural) of both hospital and patient
 1. *Dates* - Year; admission day is on a weekend and month; discharge quarter
 1. *Hospital identifiers* - 2006 and 2009: AHA hospital identifier, HCUP hospital identification number, and Hospital name from AHA Annual Survey; 2012: KID hospital number 
