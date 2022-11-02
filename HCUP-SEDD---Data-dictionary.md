@@ -1,4 +1,4 @@
-[HCUP SEDD]() - Data dictionary
+[HCUP SEDD](https://github.com/onetomapanalytics/Meta_Data/wiki/HCUP-SEDD---Healthcare-Cost-and-Utilization-Project%2C-State-Emergency-Department-Databases) - Data dictionary
 
 Here we provide information on the availability of SEDD data elements by state for 2015. Please check https://www.hcup-us.ahrq.gov/db/state/sedddist/sedddist_ddeavailbyyear.jsp for other years.
 Not all data elements are available for all states. "y" indicates that a data element is available for that state in a selected year. "-" indicates that the data element is not available for that state in a selected year.
@@ -256,3 +256,5 @@ Not all data elements are available for all states. "y" indicates that a data el
 *Hospital identifiers for the Nebraska and Minnesota SID/SASD/SEDD (i.e., AHAID, COMMUNITY_NONREHAB_NONLTAC, DSHOSPID, FREESTANDING (SASD file only, through 2017), HOSPITAL_OWNED (SASD file only, beginning 2018), HOSPID, HFIPSSTCO) are available to data purchasers whose primary affiliation is with a college/university/government and whose intended use of the data does NOT involve product development, market research, or commercial applications.
 
 **Hospital identifiers for the Iowa SID/SASD/SEDD (i.e., AHAID, COMMUNITY_NONREHAB_NONLTAC, DSHOSPID, FREESTANDING (SASD file only), HOSPID, HFIPSSTCO) are available to data purchasers whose primary affiliation is with a college/university/government and whose intended use of the data does NOT involve product development, market research, or commercial applications. If your primary affiliation is not listed above, you may still be able to obtain hospital identifiers directly from the Iowa Hospital Association.
+
+[HCUP SEDD](https://github.com/onetomapanalytics/Meta_Data/wiki/HCUP-SEDD---Healthcare-Cost-and-Utilization-Project%2C-State-Emergency-Department-Databases) - Data dictionary
