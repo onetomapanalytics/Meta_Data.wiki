@@ -9,6 +9,7 @@ Welcome to the Onetomap metadata wiki! Below is a list of healthcare datasets th
 * [[FL AHCA - Florida Agency for Healthcare Administration database]]
 * [[HCUP KID   Healthcare Cost and Utilization Project, Kids Inpatient Database]]
 * [[HCUP NIS - Healthcare Cost and Utilization Project, National (Nationwide) Inpatient Sample]]
+* [[HCUP SEDD - Healthcare Cost and Utilization Project, State Emergency Department Databases]]
 * [[HCUP SID - Healthcare Cost and Utilization Project, State Inpatient Database]]
 * [[HIMSS IT Data - Healthcare Information and Management Systems Society]]
 * [[N3C - National COVID Cohort Collaborative]]
