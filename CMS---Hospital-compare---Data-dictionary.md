@@ -1,4 +1,4 @@
-[CMS - Hospital compare]()
+[CMS - Hospital compare](https://github.com/onetomapanalytics/Meta_Data/wiki/CMS---Hospital-Compare)
 
 ## Acronym Index
 
@@ -566,4 +566,4 @@ Q23. During this hospital stay, staff took my preferences and those of my family
 Q24. When I left the hospital, I had a good understanding of the things I was responsible for in managing my health.
 Q25. When I left the hospital, I clearly understood the purpose for taking each of my medications.
 
-
+[CMS - Hospital compare](https://github.com/onetomapanalytics/Meta_Data/wiki/CMS---Hospital-Compare)
