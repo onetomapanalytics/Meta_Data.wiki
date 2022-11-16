@@ -1,3 +1,5 @@
+[CMS - Physician compare](https://github.com/onetomapanalytics/Meta_Data/wiki/CMS---Physician-Compare) Data dictionary
+
 # Doctors & Clinicians National Downloadable File: Performance Year 2018
 
 The Doctors & Clinicians national downloadable file is organized at the individual eligible clinician level; each line is unique at the clinician/enrollment record/group/address level. Clinicians with multiple Medicare enrollment records and/or single enrollments linking to multiple practice locations are listed on multiple lines.
@@ -150,3 +152,5 @@ Measures and activities are listed in the downloadable file using technical titl
 | hcpcs_description | Code Description   | Description of the HCPCS code for the specific medical service furnished by the individual clinician. HCPCS descriptions associated with CPT codes are consumer friendly descriptions provided by the AMA. CPT Consumer Friendly Descriptors are lay synonyms for CPT descriptors that are intended to help healthcare consumers who are not medical professionals understand clinical procedures on bills and patient portals. CPT Consumer Friendly Descriptors should not be used for clinical coding or documentation. All other descriptions are CMS Level II descriptions provided in long form. Due to variable length restrictions; the CMS Level II descriptions have been truncated to 256 bytes. As a result; the same HCPCS description can be associated with more than one HCPCS code. For complete CMS Level II descriptions; visit https://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets/Alpha-Numeric-HCPCS.html | 258        | string     |
 | line_srvc_cnt     | Service Count      | Frequency of individual clinician's performance of the associated HCPCS code within the specified calendar year                                                                                                   | 8          | numeric    |
 | bene_cnt          | Beneficiary Count  | The number of eligible beneficiaries that received the service or procedure identified by the individual clinician's HCPCS code                                                                                   | 8          | numeric    |
+
+[CMS - Physician compare](https://github.com/onetomapanalytics/Meta_Data/wiki/CMS---Physician-Compare) Data dictionary
