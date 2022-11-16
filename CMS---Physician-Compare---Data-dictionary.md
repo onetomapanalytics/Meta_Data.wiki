@@ -1,6 +1,6 @@
 [CMS - Physician compare](https://github.com/onetomapanalytics/Meta_Data/wiki/CMS---Physician-Compare) Data dictionary
 
-# Doctors & Clinicians National Downloadable File: Performance Year 2018
+### Doctors & Clinicians National Downloadable File: Performance Year 2018
 
 The Doctors & Clinicians national downloadable file is organized at the individual eligible clinician level; each line is unique at the clinician/enrollment record/group/address level. Clinicians with multiple Medicare enrollment records and/or single enrollments linking to multiple practice locations are listed on multiple lines.
 
@@ -51,7 +51,7 @@ The Doctors & Clinicians national downloadable file is organized at the individu
 
 
 
-# Doctors & Clinicians Quality Payment Program PY 2018 Clinician Public Reporting: Measures and Activities
+### Doctors & Clinicians Quality Payment Program PY 2018 Clinician Public Reporting: Measures and Activities
 
 *PY 2018 Merit-based Incentive Payment System (MIPS) performance information reported by clinicians*
 
@@ -79,7 +79,7 @@ Measures and activities are listed in the downloadable file using technical titl
 | live_site_ind       | Reported on DAC profiles                       | Indicator for whether or not the measure/attestation is reported on Care Compare profile pages (i.e. measures with an N value are only available in the PDC)                   | 1          | Y/N           |
 
 
-# Doctors & Clinicians Quality Payment Program PY 2018 Clinician Public Reporting: Overall MIPS Performance
+### Doctors & Clinicians Quality Payment Program PY 2018 Clinician Public Reporting: Overall MIPS Performance
 
 *PY 2018 Merit-based Incentive Payment System (MIPS) Overall Clinician Performance*
 
@@ -97,7 +97,7 @@ Measures and activities are listed in the downloadable file using technical titl
 | IA_category_score      | IA category score      | IA category score         | 12         | string     |
 | final_MIPS_score       | Final MIPS score       | Final MIPS score          | 8          | numeric    |
 
-# Doctors & Clinicians Quality Payment Program PY 2018 Group Public Reporting: Measures
+### Doctors & Clinicians Quality Payment Program PY 2018 Group Public Reporting: Measures
 
 *PY 2018 Merit-based Incentive Payment System (MIPS) performance information reported by groups*
 
@@ -122,7 +122,7 @@ Measures and activities are listed in the downloadable file using technical titl
 | live_site_ind       | Reported on PC Live Site                            | Indicator for whether or not the measure is reported on Care Compare profile pages (i.e. measures with an N value are only available in the PDC)                | 1          | Y/N           |
 
 
-# Doctors & Clinicians Quality Payment Program PY 2018 Group Public Reporting: Patient Experience
+### Doctors & Clinicians Quality Payment Program PY 2018 Group Public Reporting: Patient Experience
 
 *PY 2018 Consumer Assessment of Healthcare Providers and Systems (CAHPS) for MIPS measures reported by groups*
 
@@ -138,7 +138,7 @@ Measures and activities are listed in the downloadable file using technical titl
 | FN                | Footnote                                            | 1- Data are suppressed due to insufficient sample size or low reliability                                                                                                                                       | 1          | 1/blank       |
 
 
-# Doctors & Clinicians 2017 Clinician Utilization Data
+### Doctors & Clinicians 2017 Clinician Utilization Data
 
 | **Variable Name** | **Variable Label** | **Description**           | **Length** | **Values** |
 |-------------------|--------------------|---------------------------|------------|------------|
