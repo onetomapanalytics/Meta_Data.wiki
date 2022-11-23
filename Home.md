@@ -16,4 +16,5 @@ Welcome to the Onetomap metadata wiki! Below is a list of healthcare datasets th
 * [[HIMSS IT Data - Healthcare Information and Management Systems Society]]
 * [[N3C - National COVID Cohort Collaborative]]
 * [[NTDB - National Trauma Data Bank (TQP - Trauma Quality Program)]]
+* [[NY SPARCS - Statewide Planning and Research Cooperative System]]
 * [[STAR - Standard Transplant Analysis and Research Files]]
