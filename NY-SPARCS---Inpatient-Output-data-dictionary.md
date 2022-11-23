@@ -1,4 +1,4 @@
-[NY SPARCS]() - Inpatient Output data dictionary
+[NY SPARCS](https://github.com/onetomapanalytics/Meta_Data/wiki/NY-SPARCS---Statewide-Planning-and-Research-Cooperative-System) - Inpatient Output data dictionary
 
 # Inpatient Output data
 
