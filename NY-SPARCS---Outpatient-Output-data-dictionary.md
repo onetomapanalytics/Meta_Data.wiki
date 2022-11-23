@@ -1,4 +1,4 @@
-[NY SPARCS]() - Outpatient Output data dictionary
+[NY SPARCS](https://github.com/onetomapanalytics/Meta_Data/wiki/NY-SPARCS---Statewide-Planning-and-Research-Cooperative-System) - Outpatient Output data dictionary
 
 # OUTPATIENT OUTPUT DATA DICTIONARY
 
@@ -10575,3 +10575,5 @@ SPARCS Outpatient Output Page 294
 | Y            | Grouper Versions Used by Year Reference Table          | The values in the CURRENT; PRIOR and NEW Federal; AP State and APR State DRG; MDC; ROM and SOI fields are dependent upon the discharge year of the patient. Listed are the version numbers of the groupers used.                                | Users       |
 | Z            | Identifying and Restricted Data                        | Lists identifying fields requiring approval of the Data Protection Review Board prior to release.        | Users       |
 | ZZ           | Using Continuation Records                             | Explains how “continuation records" are created when multiple discharge records are created for a single patient stay. Explains continuation record handling for data users                        | Users       |
+
+[NY SPARCS](https://github.com/onetomapanalytics/Meta_Data/wiki/NY-SPARCS---Statewide-Planning-and-Research-Cooperative-System) - Outpatient Output data dictionary
