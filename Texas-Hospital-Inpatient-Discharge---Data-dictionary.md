@@ -1,6 +1,5 @@
-## Texas Hospital Inpatient Discharge
-
-### Public Use Data File
+## [Texas Hospital Inpatient Discharge](https://github.com/onetomapanalytics/Meta_Data/wiki/Texas-Hospital-Discharge-Data)
+##### Public Use Data File
 
 #### Data Dictionary
 
@@ -4033,3 +4032,5 @@ X Facilities that also treat children
 **Data Source:**Provider
 **Length:** 1
 **Type:** Alphanumeric
+
+[Texas Hospital Inpatient Discharge](https://github.com/onetomapanalytics/Meta_Data/wiki/Texas-Hospital-Discharge-Data)
