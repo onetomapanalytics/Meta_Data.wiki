@@ -1,6 +1,6 @@
-[NY SPARCS](https://github.com/onetomapanalytics/Meta_Data/wiki/NY-SPARCS---Statewide-Planning-and-Research-Cooperative-System) - Outpatient Output data dictionary
+## [NY SPARCS](https://github.com/onetomapanalytics/Meta_Data/wiki/NY-SPARCS---Statewide-Planning-and-Research-Cooperative-System) - Outpatient Output data dictionary
 
-# OUTPATIENT OUTPUT DATA DICTIONARY
+## OUTPATIENT OUTPUT DATA DICTIONARY
 
 ### PRIMARY RECORDS
 
