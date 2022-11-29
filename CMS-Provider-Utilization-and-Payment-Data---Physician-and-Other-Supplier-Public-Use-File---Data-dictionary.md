@@ -1,4 +1,4 @@
-[CMS Physician and Other Supplier Public Use File](https://github.com/onetomapanalytics/Meta_Data/wiki/CMS-Provider-Utilization-and-Payment-Data---Physician-and-Other-Supplier-Public-Use-Files) data dictionary
+## [CMS Physician and Other Supplier Public Use File](https://github.com/onetomapanalytics/Meta_Data/wiki/CMS-Provider-Utilization-and-Payment-Data---Physician-and-Other-Supplier-Public-Use-Files) data dictionary
 
 **APPENDIX A – Physician and Other Supplier PUF File Attributes**
 
