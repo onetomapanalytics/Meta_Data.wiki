@@ -1,4 +1,4 @@
-[EIG DCI](https://github.com/onetomapanalytics/Meta_Data/wiki/EIG-DCI---Economic-Innovation-Group-Distressed-Communities-Index-Data) - Data dictionary
+## [EIG DCI](https://github.com/onetomapanalytics/Meta_Data/wiki/EIG-DCI---Economic-Innovation-Group-Distressed-Communities-Index-Data) - Data dictionary
 
 | **Category **           | **Variable Name **                                  | **Level of Geography** |
 |-------------------------|-----------------------------------------------------|------------------------|
