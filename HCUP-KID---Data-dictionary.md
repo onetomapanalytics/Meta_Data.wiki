@@ -1,4 +1,4 @@
-[HCUP KID](https://github.com/onetomapanalytics/Meta_Data/wiki/HCUP-KID---Healthcare-Cost-and-Utilization-Project,-Kids-Inpatient-Database) - Data dictionary
+## [HCUP KID](https://github.com/onetomapanalytics/Meta_Data/wiki/HCUP-KID---Healthcare-Cost-and-Utilization-Project,-Kids-Inpatient-Database) - Data dictionary
 
 | **HCUP Data Element**   | **Descriptive Title**                                                                                            | **Years**                                      | **File(s)**                              |
 |-------------------------|------------------------------------------------------------------------------------------------------------------|------------------------------------------------|------------------------------------------|
