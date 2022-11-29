@@ -1,4 +1,4 @@
-[HCUP SEDD](https://github.com/onetomapanalytics/Meta_Data/wiki/HCUP-SEDD---Healthcare-Cost-and-Utilization-Project%2C-State-Emergency-Department-Databases) - Data dictionary
+## [HCUP SEDD](https://github.com/onetomapanalytics/Meta_Data/wiki/HCUP-SEDD---Healthcare-Cost-and-Utilization-Project%2C-State-Emergency-Department-Databases) - Data dictionary
 
 Here we provide information on the availability of SEDD data elements by state for 2015. Please check https://www.hcup-us.ahrq.gov/db/state/sedddist/sedddist_ddeavailbyyear.jsp for other years.
 Not all data elements are available for all states. "y" indicates that a data element is available for that state in a selected year. "-" indicates that the data element is not available for that state in a selected year.
