@@ -1,4 +1,4 @@
-## [SEER*STAT]() data dictionary
+## [SEER*STAT](https://github.com/onetomapanalytics/Meta_Data/wiki/SEER---Surveillance%2C-Epidemiology%2C-and-End-Results-program) data dictionary
 
 *Note: Item # refers to the NAACCR item number - see https://www.naaccr.org/StandardsandRegistryOperations/VolumeII.aspx; CS = Collaborative Staging; SSF = Site-specific Factor
 
@@ -206,3 +206,5 @@
 | 200 | Type of Reporting Source | 500 | "Contains information on where the information from this case came.  Is used in survival analysis to eliminate cases which are found at autopsy or the only information is from a death certificate.  See ASCII text file description: https://seer.cancer.gov/data-software/documentation/seerstat/nov2018/TextData.FileDescription.pdf#TYPE_OF_REPORTING_SOURCE" | Other | 17 | Yes |
 | 201 | Insurance Recode (2007+) |  | Created from NAACCR Field Primary Payer at DX; Item #=630.  Caution is urged when using this variable. Caution should be exercised when using this variable.  For more information; see https://seer.cancer.gov/seerstat/variables/seer/insurance-recode/. | Other | 17 |  |
 | 202 | Marital status at diagnosis | 150 | "See ASCII text file description: https://seer.cancer.gov/data-software/documentation/seerstat/nov2018/TextData.FileDescription.pdf#MARITAL_STATUS_AT_DX" | Other | 17 |  |
+
+[SEER*STAT](https://github.com/onetomapanalytics/Meta_Data/wiki/SEER---Surveillance%2C-Epidemiology%2C-and-End-Results-program) data dictionary
