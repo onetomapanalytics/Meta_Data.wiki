@@ -1,4 +1,4 @@
-[N3C](https://github.com/onetomapanalytics/Meta_Data/wiki/N3C---National-COVID-Cohort-Collaborative) - Data dictionary
+## [N3C](https://github.com/onetomapanalytics/Meta_Data/wiki/N3C---National-COVID-Cohort-Collaborative) - Data dictionary
 
 **1. PERSON**
 The person domain contains records that uniquely identify each patient in the source data who is time at-risk to have clinical observations recorded within the source systems. Each person record has associated demographic attributes which are assumed to be constant for the patient throughout the course of their periods of observation. All other patient-related data domains have a foreign-key reference to the person domain.
