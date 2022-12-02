@@ -145,3 +145,4 @@ The overall tract summary ranking variable is RPL_THEMES.
 | MP_UNINSUR | Adjunct variable - Percentage uninsured in the total civilian noninstitutionalized population estimate MOE 2012-2016 ACS | S2701 | HC05_MOE_VC01 |  |  |  |
 | E_DAYPOP | Adjunct variable - estimated daytime population; LandScan 2016 | N/A |  | Derived from LandScan 2016 - http://web.ornl.gov/sci/landscan/index.shtml. We followed ORNL's instructions for processing in ArcGIS; loading the LandScan grid first and maintaining WGS84 projection parameters. Using Spatial Analyst; we ran the Zonal Statistics as Table function to sum estimated daytime population for each LandScan raster cell to obtain an estimated daytime population for each SVI 2016 census tract. | Tracts having no LandScan cells that overlay have been assigned null values |  |
 
+[CDC SVI](https://github.com/onetomapanalytics/Meta_Data/wiki/CDC-SVI---Social-Vulnerability-Index) Data dictionary
