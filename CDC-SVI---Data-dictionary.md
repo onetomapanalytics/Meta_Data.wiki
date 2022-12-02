@@ -1,4 +1,4 @@
-## [SVI]() Data dictionary
+## [CDC SVI]() Data dictionary
 
 *Note*: Variables beginning with “E_” are estimates. Variables beginning with “M_” are margins of error for those estimates. Values of -999 represent “null” or “no data.”
 The four summary theme ranking variables, detailed in the Data Dictionary below, are:
