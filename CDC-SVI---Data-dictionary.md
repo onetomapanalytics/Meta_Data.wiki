@@ -1,11 +1,12 @@
-## [CDC SVI]() Data dictionary
+## [CDC SVI](https://github.com/onetomapanalytics/Meta_Data/wiki/CDC-SVI---Social-Vulnerability-Index) Data dictionary
 
 *Note*: Variables beginning with “E_” are estimates. Variables beginning with “M_” are margins of error for those estimates. Values of -999 represent “null” or “no data.”
+
 The four summary theme ranking variables, detailed in the Data Dictionary below, are:
-• Socioeconomic theme - RPL_THEME1
-• Household Composition and Disability - RPL_THEME2
-• Minority Status & Language - RPL_THEME3
-• Housing & Transportation - RPL_THEME4
+- Socioeconomic theme - RPL_THEME1
+- Household Composition and Disability - RPL_THEME2
+- Minority Status & Language - RPL_THEME3
+- Housing & Transportation - RPL_THEME4
 The overall tract summary ranking variable is RPL_THEMES.
 
 | **2016 VARIABLE NAME** | **2016 DESCRIPTION** | **CENSUS or SVI TABLE(S)** | **TABLE FIELD CALCULATION** | **CALCULATION DESCRIPTION** | **NOTES** | **** |
@@ -143,3 +144,4 @@ The overall tract summary ranking variable is RPL_THEMES.
 | EP_UNINSUR | Adjunct variable - Percentage uninsured in the total civilian noninstitutionalized population estimate 2012-2016 ACS | S2701 | HC05_EST_VC01 |  |  |  |
 | MP_UNINSUR | Adjunct variable - Percentage uninsured in the total civilian noninstitutionalized population estimate MOE 2012-2016 ACS | S2701 | HC05_MOE_VC01 |  |  |  |
 | E_DAYPOP | Adjunct variable - estimated daytime population; LandScan 2016 | N/A |  | Derived from LandScan 2016 - http://web.ornl.gov/sci/landscan/index.shtml. We followed ORNL's instructions for processing in ArcGIS; loading the LandScan grid first and maintaining WGS84 projection parameters. Using Spatial Analyst; we ran the Zonal Statistics as Table function to sum estimated daytime population for each LandScan raster cell to obtain an estimated daytime population for each SVI 2016 census tract. | Tracts having no LandScan cells that overlay have been assigned null values |  |
+
