@@ -15,6 +15,7 @@ Welcome to the Onetomap metadata wiki! Below is a list of healthcare datasets th
 * [[HCUP SEDD - Healthcare Cost and Utilization Project, State Emergency Department Databases]]
 * [[HCUP SID - Healthcare Cost and Utilization Project, State Inpatient Database]]
 * [[HIMSS IT Data - Healthcare Information and Management Systems Society]]
+* [[HSAF - Hospital Service Area Files]]
 * [[N3C - National COVID Cohort Collaborative]]
 * [[NTDB - National Trauma Data Bank (TQP - Trauma Quality Program)]]
 * [[NSQIP - National Surgical Quality Improvement Program]]
