@@ -46,7 +46,7 @@ To access the HSAF data dictionary, click [here](https://github.com/onetomapanal
 
 ## Linkage to other datasets
 
-Linkages can be established for any dataset that might have geolocation data [i.e., ZIP code] or the provider ID (Medicare number).
+Linkages can be established for any dataset that might have geolocation data (i.e., ZIP code) or the provider ID (Medicare number).
 <!-- Linkages can be established with [specify databases for which the linkage is already known] [link].-->
 
 
