@@ -1,4 +1,4 @@
-## [STS Intermacs]() data dictionary
+## [STS Intermacs](https://github.com/onetomapanalytics/Meta_Data/wiki/STS-Intermacs-de-identified-datasets) data dictionary
 
 ### PUF Data Dictionary - PUF-ID-2020-001
 
@@ -897,3 +897,8 @@
 | 163 | VAD_INDICATION | Num | 8 | ISF_INDICATE_VAD. | 6. | VAD Indication |
 | 269 | VO2_MAX | Num | 8 | 6. | 6. | VO2 Max (mL/kg/min) |
 | 61 | WGT_KG | Num | 8 | 8.2 | BEST12. | Weight (kg) |
+
+
+
+[STS Intermacs](https://github.com/onetomapanalytics/Meta_Data/wiki/STS-Intermacs-de-identified-datasets) data dictionary
+
