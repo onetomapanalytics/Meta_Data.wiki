@@ -18,6 +18,7 @@ Welcome to the Onetomap metadata wiki! Below is a list of healthcare datasets th
 * [[HSAF - Hospital Service Area Files]]
 * [[MBSAQIP - Metabolic and Bariatric Surgery Accreditation and Quality Improvement Program ]]
 * [[N3C - National COVID Cohort Collaborative]]
+* [[NPDB - National Practitioner Data Bank Public Use Data File]]
 * [[NTDB - National Trauma Data Bank (TQP - Trauma Quality Program)]]
 * [[NSQIP - National Surgical Quality Improvement Program]]
 * [[NY SPARCS - Statewide Planning and Research Cooperative System]]
