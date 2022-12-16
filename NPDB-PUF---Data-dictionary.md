@@ -1,4 +1,4 @@
-## [NPDB PUF]() Data dictionary
+## [NPDB PUF](https://github.com/onetomapanalytics/Meta_Data/wiki/NPDB---National-Practitioner-Data-Bank-Public-Use-Data-File) Data dictionary
 
 | **Variable** | **Type** | **Variable Label** | **Length** | **Start** | **End** |
 |---|---|---|---|---|---|
@@ -1817,3 +1817,4 @@ Value Label
 1 Malpractice Payment Made by a State Fund
 ```
 
+[NPDB PUF](https://github.com/onetomapanalytics/Meta_Data/wiki/NPDB---National-Practitioner-Data-Bank-Public-Use-Data-File) Data dictionary
