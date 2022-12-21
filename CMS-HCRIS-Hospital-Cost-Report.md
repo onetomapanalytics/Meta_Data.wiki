@@ -23,10 +23,10 @@
 
 ## Applicable methods 
 
-1. Association analysis, such as generalized linear models (GLM) ([1](23551644), [2](26116220))
-1. Causation, such as difference-in-differences ([3](32583906), [4](31738715))
-1. Descriptive analyses ([5](33397751))
-1. Time to event ([7](32684072))
+1. Association analysis, such as generalized linear models (GLM) ([1](https://pubmed.ncbi.nlm.nih.gov/23551644), [2](https://pubmed.ncbi.nlm.nih.gov/26116220))
+1. Causation, such as difference-in-differences ([3](https://pubmed.ncbi.nlm.nih.gov/32583906), [4](https://pubmed.ncbi.nlm.nih.gov/31738715))
+1. Descriptive analyses ([5](https://pubmed.ncbi.nlm.nih.gov/33397751))
+1. Time to event ([6](https://pubmed.ncbi.nlm.nih.gov/32684072))
 
 
 ## High-impact designs 
