@@ -1,4 +1,4 @@
-## [NRD]() Data dictionary 
+## [NRD](https://github.com/onetomapanalytics/Meta_Data/wiki/HCUP-NRD---Healthcare-Cost-and-Utilization-Project%2C-Nationwide-Readmissions-Database) Data dictionary 
 
 ### Data Elements in the NRD Core File
 
@@ -130,3 +130,5 @@
 | S_DISC_U | Number of NRD discharges in the stratum |
 | S_HOSP_U | Number of NRD hospitals in the stratum |
 | TOTAL_DISC | Total number of discharges for this hospital in the NRD |
+
+[NRD](https://github.com/onetomapanalytics/Meta_Data/wiki/HCUP-NRD---Healthcare-Cost-and-Utilization-Project%2C-Nationwide-Readmissions-Database) Data dictionary 
