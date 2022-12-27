@@ -61,3 +61,5 @@
 | DEFAULT_TYPE | string | Code indicating the type of default (DEFAULT_TYPE) |
 | REINSTATED | string | A flag indicating whether the issue was reinstated and consequently is no longer in default (REINSTATED) |
 | REINSTATED_DATE | double | The date on which the issue was reinstated (REINSTATED_DATE) |
+
+[WRDS](https://github.com/onetomapanalytics/Meta_Data/wiki/WRDS---Corporate-Bond-Database) Data dictionary
