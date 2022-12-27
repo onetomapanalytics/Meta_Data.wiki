@@ -1,4 +1,4 @@
-## [WRDS]() Data dictionary
+## [WRDS](https://github.com/onetomapanalytics/Meta_Data/wiki/WRDS---Corporate-Bond-Database) Data dictionary
 
 | **Variable Name** | **Type** | **Description** |
 |---|---|---|
