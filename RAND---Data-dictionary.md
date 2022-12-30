@@ -1,4 +1,4 @@
-## [RAND]() Data dictionary
+## [RAND](https://github.com/onetomapanalytics/Meta_Data/wiki/RAND---Hospital-Data) Data dictionary
 
 | **Category** | **Variable** | **Label** | **Included in free datasets for registered users? (If no, then only available to subscribers)** | **Character or numeric?** |
 |---|---|---|---|---|
@@ -1562,3 +1562,5 @@
 |  | icu_beds_inter_only96 | ICU beds intermediate variable (2552-96 only) [icu_beds_inter_only96] | No | Numeric |
 |  | mdcr_inpat_costs_CMI_nonmissing | Medicare inpatient operating costs, set to 0 if impact_cmi is missing [mdcr_inpat_costs_CMI_nonmissing] | No | Numeric |
 |  | total_salaries_bens_annualized | Total salaries and employee benefits, annualized (i.e. represents a full year)  [total_salaries_bens_annualized] | No | Numeric |
+
+[RAND](https://github.com/onetomapanalytics/Meta_Data/wiki/RAND---Hospital-Data) Data dictionary
