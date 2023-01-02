@@ -1,4 +1,4 @@
-## [BCSC Risk Factor]() Data dictionary
+## [BCSC Risk Factor](https://github.com/onetomapanalytics/Meta_Data/wiki/BCSC-Risk-Factors-Dataset---Breast-Cancer-Surveillance-Consortium) Data dictionary
 
 | Variable Name                                | Description                                         | Coding                       |
 |----------------------------------------------|-----------------------------------------------------|------------------------------|
@@ -15,3 +15,5 @@
 | biophx                                       | Previous breast biopsy or aspiration                | 0 = No; 1 = Yes; 9 = Unknown |
 | breast_cancer_history                        | Prior breast cancer diagnosis                       | 0 = No; 1 = Yes; 9 = Unknown |
 | count                                        | Frequency count of this combination of covariates   | Numerical                    |
+
+[BCSC Risk Factor](https://github.com/onetomapanalytics/Meta_Data/wiki/BCSC-Risk-Factors-Dataset---Breast-Cancer-Surveillance-Consortium) Data dictionary
