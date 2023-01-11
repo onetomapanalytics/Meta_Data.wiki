@@ -18,14 +18,14 @@
 
 ## Applicable methods 
 
-1. Association methods, such as inferential tests ([y](https://pubmed.ncbi.nlm.nih.gov/14570948/)), logistic regression ([](https://academic.oup.com/jnci/article/98/17/1204/2521747), [x](https://pubmed.ncbi.nlm.nih.gov/29435556/))
+1. Association methods, such as inferential tests ([1](https://pubmed.ncbi.nlm.nih.gov/14570948/)), logistic regression ([2](https://academic.oup.com/jnci/article/98/17/1204/2521747), [3](https://pubmed.ncbi.nlm.nih.gov/29435556/))
 
 
 ## High-impact designs 
 
-- Compare BCSC screening rates with other datasets, such as National Breast and Cervical Cancer Early Detection Program (NBCCEDP, United States) and the National Health Service Breast Screening Program (NHSBSP, United Kingdom) ([y](https://pubmed.ncbi.nlm.nih.gov/14570948/))
+- Compare BCSC screening rates with other datasets, such as National Breast and Cervical Cancer Early Detection Program (NBCCEDP, United States) and the National Health Service Breast Screening Program (NHSBSP, United Kingdom) ([1](https://pubmed.ncbi.nlm.nih.gov/14570948/))
 
-- Evaluate biopsy rates and yield in the 90 days following screening ([x](https://pubmed.ncbi.nlm.nih.gov/29435556/))
+- Evaluate biopsy rates and yield in the 90 days following screening ([3](https://pubmed.ncbi.nlm.nih.gov/29435556/))
 
 ## Data dictionary
 
