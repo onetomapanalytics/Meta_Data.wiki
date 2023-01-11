@@ -30,7 +30,7 @@
 
 - Evaluate the association between risk factors and breast cancer incidence ([2](https://pubmed.ncbi.nlm.nih.gov/29435563/))
 
-- Identify women at high risk for breast cancer ([4](https://pubmed.ncbi.nlm.nih.gov/30869999/), [5](https://pubmed.ncbi.nlm.nih.gov/31260054/))
+- Identify women at high risk for breast cancer ([5](https://pubmed.ncbi.nlm.nih.gov/30869999/), [6](https://pubmed.ncbi.nlm.nih.gov/31260054/))
 
 
 ## Data dictionary
