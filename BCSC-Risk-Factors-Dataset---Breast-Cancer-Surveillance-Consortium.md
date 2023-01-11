@@ -19,9 +19,9 @@
 
 ## Applicable methods 
 
-1. Association methods, such as logistic regression ([1](https://pubmed.ncbi.nlm.nih.gov/28152151/)), Cox proportional hazards models ([2](https://pubmed.ncbi.nlm.nih.gov/29435563/), [3]((https://pubmed.ncbi.nlm.nih.gov/29516372), [](28986348))
-1. Descriptive analysis ([1](https://pubmed.ncbi.nlm.nih.gov/28152151/), [4](https://pubmed.ncbi.nlm.nih.gov/30869999/), [5](https://pubmed.ncbi.nlm.nih.gov/31260054/))
-1. Area under the curve ([6](https://pubmed.ncbi.nlm.nih.gov/35008209/), [7](https://pubmed.ncbi.nlm.nih.gov/30796654/), [8](https://pubmed.ncbi.nlm.nih.gov/31114019/))
+1. Association methods, such as logistic regression ([1](https://pubmed.ncbi.nlm.nih.gov/28152151/)), Cox proportional hazards models ([2](https://pubmed.ncbi.nlm.nih.gov/29435563/), [3](https://pubmed.ncbi.nlm.nih.gov/29516372), [4](https://pubmed.ncbi.nlm.nih.gov/28986348))
+1. Descriptive analysis ([1](https://pubmed.ncbi.nlm.nih.gov/28152151/), [5](https://pubmed.ncbi.nlm.nih.gov/30869999/), [6](https://pubmed.ncbi.nlm.nih.gov/31260054/))
+1. Area under the curve ([7](https://pubmed.ncbi.nlm.nih.gov/35008209/), [8](https://pubmed.ncbi.nlm.nih.gov/30796654/), [9](https://pubmed.ncbi.nlm.nih.gov/31114019/))
 
 
 ## High-impact designs 
