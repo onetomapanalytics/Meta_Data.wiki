@@ -18,7 +18,7 @@
 
 ## Applicable methods 
 
-1. Association methods, such as logistic regression [1](https://academic.oup.com/jnci/article/99/17/1335/2522285)
+1. Association methods, such as logistic regression ([1](https://academic.oup.com/jnci/article/99/17/1335/2522285))
 
 
 <!-- ## High impact designs -->
