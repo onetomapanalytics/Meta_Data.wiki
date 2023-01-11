@@ -1,4 +1,4 @@
-## [BCSC Risk estimation dataset](add_link) data dictionary
+## [BCSC Risk estimation dataset](https://github.com/onetomapanalytics/Meta_Data/wiki/BCSC-Risk-estimation-dataset) data dictionary
 
 | **Variable** | **Name** | **Column** | **Coding** |
 |---|---|---|---|
@@ -18,3 +18,6 @@
 | 14 | cancer | 28 | Diagnosis of invasive or ductal carcinoma in situ breast cancer within one year of the index screening mammogram: 0 = no; 1 = yes |
 | 15 | training | 30 | Training data: 0 = no (validation); 1 = yes (training) |
 | 16 | count | 32-37 | Frequency count of this combination of covariates and outcomes (all variables 1 to 15) |
+
+
+[BCSC Risk estimation dataset](https://github.com/onetomapanalytics/Meta_Data/wiki/BCSC-Risk-estimation-dataset) data dictionary
