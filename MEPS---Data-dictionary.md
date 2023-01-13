@@ -1,13 +1,13 @@
 ## [MEPS]() - Data dictionary
 
-###	Household Component Full-Year files 
+##	Household Component Full-Year files 
 *Expenditure and utilization data for the calendar year from several rounds of data collection.*
 
-#### Full-Year Consolidated Data files
+### Full-Year Consolidated Data files
 
-* **SURVEY ADMINISTRATION VARIABLES - PUBLIC USE**
+* **Survey administration variables - public use**
 
-| **VARIABLE** | **DESCRIPTION** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |---|---|---|
 | DUID | Dwelling Unit ID | Assigned in Sampling |
 | PID | Person Number | Assigned in Sampling or by CAPI |
@@ -91,9 +91,9 @@
 | RURSLT53 | RU Result – R5/3 Assigned by CAPI |
 
 
-* **DEMOGRAPHIC VARIABLES - PUBLIC USE**
+* **Demographic variables - public use**
 
-| **VARIABLE** | **DESCRIPTION** | **SOURCE**|
+| **Variable** | **Description** | **Source** |
 |--------------|-----------------|-----------|
 | AGE31X | Age – R3/1 (Edited/Imputed) | RE 12, 57-66 |
 | AGE42X | Age – R4/2 (Edited/Imputed) | RE 12, 57-66 |
@@ -154,9 +154,9 @@
 | DAPID53X | PID of Person’s Dad – RD 5/3 | RE 76-77 |
 
 
-* **INCOME VARIABLES**
+* **Income variables**
 
-| **VARIABLE** | **DESCRIPTION** | **SOURCE**| 
+| **Variable** | **Description** | **Source** |
 |--------------|-----------------|-----------|
 | AFDC13 | Did Person’s Check Include Tanf IN 44 |
 | FILEDR13 | Has Person Filed A Fed Income Tax Return | IN 02 |
@@ -220,9 +220,9 @@
 | HIEUIDX | Health Insurance Eligibility Unit Identifier | Constructed |
 
 
-* **PERSON-LEVEL CONDITION VARIABLES - PUBLIC USE**
+* **Person-level condition variables - public use**
 
-| **VARIABLE** | **DESCRIPTION** | **SOURCE**|
+| **Variable** | **Description** | **Source** |
 |--------------|-----------------|-----------|
 | RTHLTH31 | Perceived Health Status – RD 3/1 | PE00A |
 | RTHLTH42 | Perceived Health Status – RD 4/2 | PE00A |
@@ -291,9 +291,9 @@
 | PREGNT53 | Pregnant During Ref Period – RD 5/3 | CE05B |
 
 
-* **HEALTH STATUS VARIABLES - PUBLIC USE**
+* **Health status variables - public use**
 
-| **VARIABLE** | **DESCRIPTION** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------------|------------|
 | IADLHP31 | ADL Screener – RD 3/1 | HE1-3 |
 | IADLHP53 | ADL Screener – RD 5/3 | HE1-3 |
@@ -536,9 +536,9 @@
 | DSPRX53 | DCS: Was Respondent a Proxy | Constructed |
 
 
-* **DISABILITY DAYS VARIABLES – PUBLIC USE**
+* **Disability days variables – public use**
 
-| **VARIABLE** | **DESCRIPTION** | **SOURCE**|
+| **Variable** | **Description** | **Source** |
 |--------------|-----------------|-----------|
 | DDNWRK31 | # Days  Missed Work Due to Ill/Inj (RD31) | DD02, DD02A |
 | DDNWRK42 | # Days  Missed Work Due to Ill/Inj (RD42) | DD02 |
@@ -554,9 +554,9 @@
 | OTHNDD53 | # Day Missed Work to Care for Oth (RD53) | DD11, DD11A |
 
 
-* **ACCESS TO CARE VARIABLES - PUBLIC USE**
+* **Access to care variables - public use**
 
-| **VARIABLE** | **DESCRIPTION** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------------|------------|
 | ACCELI42 | Pers Eligible for Access Supplement-R4/2 | Constructed |
 | LANGHM42 | AC01 Language Spoken Most in Home-R4/2 | AC01 |
@@ -637,9 +637,9 @@
 | PMDLPR42 | AC55 Prb Dlayd Getting Nec Pres Med-R4/2 | AC55 |
 
 
-* **EMPLOYMENT VARIABLES - PUBLIC USE**
+* **Employment variables - public use**
 
-| **VARIABLE** | **DESCRIPTION** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------------|------------|
 | EMPST31 | Employment Status RD 3/1 | EM1-3; RJ 1, 6 |
 | EMPST42 | Employment Status RD 4/2 | EM1-3; RJ 1, 6 |
@@ -740,9 +740,10 @@
 | OFREMP53 | Employer Offers Health Ins RD 5/3 CMJ | EM115A, RJ08AAA |
 
 
-* **HEALTH INSURANCE VARIABLES - PUBLIC USE** - MONTHLY HEALTH INSURANCE COVERAGE INDICATORS
+* **Health insurance variables - public use**  
+*Monthly health insurance coverage indicators*
 
-| **VARIABLE** | **DESCRIPTION** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------------|------------|
 | TRImm13X | Covered by TRICARE/CHAMPVA in mm 13 (Ed), where mm = JA-DE | HX12, 13, PR19- 22, HQ Section |
 | MCRmm13 | Covered by Medicare in mm 13, where mm = JA-DE | HX05-07, 27, 29, 29OV |
@@ -769,9 +770,9 @@
 | INSmm13X | Covr by Hosp/Med Ins in mm 13 (Ed), where mm = JA-DE | PUBmm13X, PRImm13 |
 
 
-* **SUMMARY HEALTH INSURANCE COVERAGE INDICATORS**
+* **Summary health insurance coverage indicators**
 
-| **VARIABLE** | **DESCRIPTION** | **SOURCE**|
+| **Variable** | **Description** | **Source** |
 |--------------|-----------------|-----------|
 | PRVEV13 | Ever Have Private Insurance during 13 | Constructed |
 | TRIEV13 | Ever Have TRICARE/CHAMPVA during 13 | Constructed |
@@ -784,9 +785,9 @@
 | INSURC13 | Full Year Insurance Coverage Status 2013 | Constructed |
 
 
-* **MANAGED CARE VARIABLES**
+* **Managed care variables**
 
-| **VARIABLE** | **DESCRIPTION** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------------|------------|
 | TRIST31X | Covered by TRICARE Standard – R3/1 | HX12, 12A, 13, PR19, 19A, 20-22, HQ Section |
 | TRIST42X | Covered by TRICARE Standard – R4/2 | HX12, 12A, 13, PR19, 19A, 20-22, HQ Section |
@@ -836,18 +837,18 @@
 | PRDRNP42 | Cov by Dr List-Pays Non-Plan Drs-R4/2 | PRVDRL42, MC04, MC01-03, HX2-4, 21-24,48; HP, OE, HQ, EM, and RJ Sections |
 
 
-* **FLEXIBLE SPENDING ACCOUNT VARIABLES**
+* **Flexible spending account variables**
 
-| **VARIABLE** | **DESCRIPTION** | **SOURCE**|
+| **Variable** | **Description** | **Source** |
 |--------------|-----------------|-----------|
 | FSAGT31 | Anyone in RU Have FSA - R3/1 | HX63C|
 | HASFSA31 | Person is FSA Holder - R3/1 | HX63D|
 | FSAAMT31 | FSA Total Amount for RU - R3/1 | HX63E|
 
 
-* **DURATION OF HEALTH INSURANCE VARIABLES**
+* **Duration of health insurance variables**
 
-| **VARIABLE** | **DESCRIPTION** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------------|------------|
 | PREVCOVR | Per Cov by Ins in Prev 2 Yrs–Panl 18 Only | HX64 |
 | COVRMM | Month Most Recently Covered–Panel 18 Only | HX65 |
@@ -874,9 +875,9 @@
 | INSENDYY | Year Most Recently Covd–Panel 18 Only | HX77 |
 
 
-* **OTHER HEALTH INSURANCE COVERAGE VARIABLES**
+* **Other health insurance coverage variables**
 
-| **VARIABLE** | **DESCRIPTION** | **SOURCE**|
+| **Variable** | **Description** | **Source** |
 |--------------|-----------------|-----------|
 | TRICR31X | Cov by TRICR/CHAMV - R3/1 Int Dt (Ed) | Constructed |
 | TRICR42X | Cov by TRICR/CHAMV - R4/2 Int Dt (Ed) | Constructed |
@@ -980,9 +981,9 @@
 | STPRAT13 | State Insurance Any Time in R5/R3 | Constructed |
 
 
-* **DENTAL AND PRESCRIPTION DRUG PRIVATE INSURANCE VARIABLES**
+* **Dental and prescription drug private insurance variables**
 
-| **VARIABLE** | **DESCRIPTION** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------------|------------|
 | DENTIN31 | Dental Insurance– RD 3/1 | HX48, OE10, OE24, OE37 |
 | DENTIN42 | Dental Insurance– RD 4/2 | HX48, OE10, OE24, OE37 |
@@ -996,9 +997,9 @@
 | PMDINS13 | Pmed Insurance Any Time in R5/R3 | HX48, OE10, OE24, OE37 |
 
 
-* **THIRD PARTY PAYER VARIABLES – PUBLIC USE**
+* **Third party payer variables – public use**
 
-| **VARIABLE** | **DESCRIPTION** | **SOURCE**|
+| **Variable** | **Description** | **Source** |
 |--------------|-----------------|-----------|
 | PMEDUP31 | Has Usual 3rd Party Payer for Pmeds – R3/1 | CP01A |
 | PMEDUP42 | Has Usual 3rd Party Payer for Pmeds – R4/2 | CP01A |
@@ -1010,9 +1011,9 @@
 | PMEDPP42 | Out-of-Pocket Payment For Last PMED-R4/2 | CP01C/CP01COV1 |
 
 
-* **PERSON-LEVEL UTILIZATION VARIABLES - PUBLIC USE**
+* **Person-level utilization variables - public use**
 
-| **VARIABLE** | **DESCRIPTION** | **SOURCE**|
+| **Variable** | **Description** | **Source** |
 |--------------|-----------------|-----------|
 | OBTOTV13 | #  Office-Based Provider Visits 2013 | Constructed |
 | OBDRV13 | #  Office-Based Physician Visits 2013 | Constructed |
@@ -1044,9 +1045,9 @@
 | RXTOT13 | #  Prescribed Medicines including Refills 2013 | Constructed |
 
 
-* **WEIGHTS VARIABLES - PUBLIC USE**
+* **Weights variables - public use**
 
-| **VARIABLE** | **DESCRIPTION** | **SOURCE**|
+| **Variable** | **Description** | **Source** |
 |--------------|-----------------|-----------|
 | PERWT13F | Final Person Weight, 2013 | Constructed |
 | FAMWT13F | Final Family Weight, 2013 | Constructed |
@@ -1057,11 +1058,11 @@
 | VARPSU | Variance Estimation PSU - 2013 | Constructed |
 
 
-#### Full-Year Population Characteristics files
+### Full-Year Population Characteristics files
 
-* **SURVEY ADMINISTRATION VARIABLES - PUBLIC USE**
+* **Survey administration variables - public use**
 
-| **VARIABLE** | **DESCRIPTION** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |---|---|---|
 | DUID | Dwelling Unit ID | Assigned in Sampling |
 | PID | Person Number | Assigned in Sampling or by CAPI |
@@ -1142,9 +1143,9 @@
 | RURSLT53 | RU Result – R5/3 | Assigned by CAPI |
 
 
-* **DEMOGRAPHIC VARIABLES - PUBLIC USE**
+* **Demographic variables - public use**
 
-| **VARIABLE** | **DESCRIPTION** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |---|---|---|
 | AGE31X | Age – R3/1 (Edited/Imputed) | RE  12, 57-66 |
 | AGE42X | Age – R4/2 (Edited/Imputed) | RE  12, 57-66 |
@@ -1198,9 +1199,9 @@
 | YRSINUS | Years Person Lived in the US | RE102D, RE102E |
 
 
-* **PERSON-LEVEL CONDITION VARIABLES - PUBLIC USE**
+* **Person-level condition variables - public use**
 
-| **VARIABLE** | **DESCRIPTION** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |---|---|---|
 | RTHLTH31 | Perceived Health Status – RD 3/1 | PE00A |
 | RTHLTH42 | Perceived Health Status – RD 4/2 | PE00A |
@@ -1269,9 +1270,9 @@
 | PREGNT53 | Pregnant During Ref Period – RD 5/3 | CE05B |
 
 
-* **HEALTH STATUS VARIABLES - PUBLIC USE**
+* **Health status variables - public use**
 
-| **VARIABLE** | **DESCRIPTION** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |---|---|---|
 | IADLHP31 | IADL Screener – RD 3/1 | HE 1-3 |
 | IADLHP53 | IADL Screener – RD 5/3 | HE 1-3 |
@@ -1472,9 +1473,9 @@
 | ADLANG42 | SAQ: Language of SAQ Interview | Constructed  |
 
 
-* **DISABILITY DAYS VARIABLES – PUBLIC USE**
+* **Disability days variables – public use**
 
-| **VARIABLE** | **DESCRIPTION** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |---|---|---|
 | DDNWRK31 |  #  Days Missed Work Due to Ill/Inj (RD31 | DD02; DD02A |
 | DDNWRK42 |  #  Days Missed Work Due to Ill/Inj (RD42 | DD02 |
@@ -1490,9 +1491,9 @@
 | OTHNDD53 |  #  Day Missed Work to Care for Oth (RD53 | DD11; DD11A |
 
 
-* **ACCESS TO CARE VARIABLES - PUBLIC USE**
+* **Access to care variables - public use**
 
-| **VARIABLE** | **DESCRIPTION** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |---|---|---|
 | ACCELI42 | Pers Eligible for Access Supplement-R4/2 | Constructed |
 | HAVEUS42 | AC05 Does Person Have USC Provider-R4/2 | AC05 |
@@ -1559,9 +1560,9 @@
 | PMDLRS42 | AC54 Rsn Dlayd Getting Nec Pres Med-R4/2 | AC54 |
 
 
-* **EMPLOYMENT VARIABLES - PUBLIC USE**
+* **Employment variables - public use**
 
-| **VARIABLE** | **DESCRIPTION** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |---|---|---|
 | EMPST31 | Employment Status RD 3/1 | EM 1-3; RJ 1, 6 |
 | EMPST42 | Employment Status RD 4/2 | EM 1-3; RJ 1, 6 |
@@ -1662,9 +1663,10 @@
 | OFREMP53 | Employer Offers Health Ins RD 5/3 CMJ  | EM 115A; RJ08AAA |
 
 
-* **HEALTH INSURANCE VARIABLES - PUBLIC USE** - MONTHLY HEALTH INSURANCE COVERAGE INDICATORS
+* **Health insurance variables - public use** 
+*Monthly health insurance coverage indicators*
 
-| **VARIABLE** | **DESCRIPTION** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |---|---|---|
 | TRImm14X | Covered by  TRICARE/CHAMPVA in mm 14 (Ed), where mm = JA-DE | HX12, 13, PR19-22, HQ Section |
 | MCRmm14 | Covered by  Medicare in mm 14, where mm = JA-DE | HX05-07, 27, 29, 29OV |
@@ -1693,9 +1695,9 @@
 | INSmm14X | Covr by Hosp/Med Ins in mm 14 (Ed), where mm = JA-DE | PUBmm14X, PRImm14
 
 
-* **SUMMARY HEALTH INSURANCE COVERAGE INDICATORS**
+* **Summary health insurance coverage indicators**
 
-| **VARIABLE** | **DESCRIPTION** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |---|---|---|
 | PRVEV14 | Ever Have Private Insurance during 14 | Constructed |
 | TRIEV14 | Ever Have TRICARE/CHAMPVA during 14 | Constructed |
@@ -1708,9 +1710,9 @@
 | INSURC14 | Full Year Insurance Coverage Status 2014 | Constructed |
 
 
-* **MANAGED CARE VARIABLES**
+* **Managed care variables**
 
-| **VARIABLE** | **DESCRIPTION** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |---|---|---|
 | TRIST31X | Covered by TRICARE Standard – R3/1 | HX12, 12A, 13, PR19, 19A, 20- 22, HQ Section |
 | TRIST42X | Covered by TRICARE Standard – R4/2 | HX12, 12A, 13, PR19, 19A, 20- 22, HQ Section |
@@ -1750,18 +1752,18 @@
 | PRVHMO14 | Private HMO Any Time in R5/R3 | MC01, HX2-4, 21-24,48; HP, OE, HQ, EM, and RJ Sections |
 
 
-* **FLEXIBLE SPENDING ACCOUNT VARIABLES**
+* **Flexible spending account variables**
 
-| **VARIABLE** | **DESCRIPTION** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |---|---|---|
 | FSAGT31 | Anyone in RU Have FSA - R3/1 | HX63C |
 | HASFSA31 | Person is FSA Holder - R3/1 | HX63D |
 | FSAAMT31 | FSA Total Amount for RU - R3/1 | HX63E |
 
 
-* **DURATION OF HEALTH INSURANCE VARIABLES**
+* **Duration of health insurance variables**
 
-| **VARIABLE** | **DESCRIPTION** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |---|---|---|
 | PREVCOVR | Per Cov by Ins in Prev 2 Yrs–Panl 19 Only | HX64 |
 | COVRMM | Month Most Recently Covered–Panel 19 Only | HX65 |
@@ -1788,9 +1790,9 @@
 | INSENDYY | Year Most Recently Covd–Panel 19 Only | HX77 |
 
 
-* **OTHER HEALTH INSURANCE COVERAGE VARIABLES**
+* **Other health insurance coverage variables**
 
-| **VARIABLE** | **DESCRIPTION** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |---|---|---|
 | TRICR31X | Cov by TRICR/CHAMV - R3/1 Int Dt (Ed) | Constructed |
 | TRICR42X | Cov by TRICR/CHAMV - R4/2 Int Dt (Ed) | Constructed |
@@ -1898,9 +1900,9 @@
 | STPRAT14 | State Insurance Any Time in R5/R3 | Constructed |
 
 
-* **DENTAL AND PRESCRIPTION DRUG PRIVATE INSURANCE VARIABLES**
+* **Dental and prescription drug private insurance variables**
 
-| **VARIABLE** | **DESCRIPTION** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |---|---|---|
 | DENTIN31 | Dental Insurance– RD 3/1 | HX48, OE10, OE24, OE37 |
 | DENTIN42 | Dental Insurance– RD 4/2 | HX48, OE10, OE24, OE37 |
@@ -1914,18 +1916,18 @@
 | PMDINS14 | Pmed Insurance Any Time in R5/R3 | HX48, OE10, OE24, OE37 |
 
 
-* **MEDICAL DEBT VARIABLES**
+* **Medical debt variables**
 
-| **VARIABLE** | **DESCRIPTION** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |---|---|---|
 | PROBPY42 | Family Having Prob Paying Medical Bills | HX81 |
 | CRFMPY42 | Family Med Bills Being Paid Over Time | HX82 |
 | PYUNBL42 | Unable to Pay Family Medical Bills | HX83 |
 
 
-* **THIRD PARTY PAYER VARIABLES – PUBLIC USE**
+* **Third party payer variables – public use**
 
-| **VARIABLE** | **DESCRIPTION** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |---|---|---|
 | PMEDUP31 | Has Usual 3rd Party Payer for Pmeds – R3/1 | CP01A |
 | PMEDUP42 | Has Usual 3rd Party Payer for Pmeds – R4/2 | CP01A |
@@ -1935,9 +1937,9 @@
 | PMEDPY53 | Usual 3rd Party Payer for Pmeds – R5/3 | CP01B |
 
 
-* **PERSON-LEVEL UTILIZATION VARIABLES - PUBLIC USE**
+* **Person-level utilization variables - public use**
 
-| **VARIABLE** | **DESCRIPTION** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |---|---|---|
 | OBTOTV14 | # Office-Based Provider Visits 2014 | Constructed |
 | OBDRV14 | # Office-Based Physician Visits 2014 | Constructed |
@@ -1963,20 +1965,21 @@
 | HHINFD14 | # Informal Home Hlth Provider Days 2014 | Constructed |
 
 
-* **WEIGHTS VARIABLES - PUBLIC USE**
+* **Weights variables - public use**
 
-| **VARIABLE** | **DESCRIPTION** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |---|---|---|
 | PERWT14P | Use File Person Weight | Constructed |
 | SAQWT14P | Use File SAQ Weight | Constructed |
 | VARSTR | Variance Estimation Stratum - 2014 | Constructed |
 | VARPSU | Variance Estimation PSU - 2014 | Constructed |
 
-#### Medical Conditions files
 
-* **UNIQUE IDENTIFIER VARIABLES**
+### Medical Conditions files
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+* **Unique identifier variables**
+
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | DUID | Dwelling Unit ID | Assigned In Sampling |
 | PID | Person Number | Assigned In Sampling |
@@ -1987,9 +1990,9 @@
 | CONDRN | Condition Round Number | CAPI Derived |
 
 
-* **MEDICAL CONDITION VARIABLES**
+* **Medical condition variables**
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | AGEDIAG | Age When Diagnosed | PE section |
 | CRND1 | Has Condition Information In Round 1 | Constructed |
@@ -2004,9 +2007,9 @@
 | CCCODEX | Clinical Classification Code - Edited | Constructed/Edited |
 
 
-* **UTILIZATION VARIABLES**
+* **Utilization variables**
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | HHNUM | # Home Health Events Assoc. w/ Condition | Constructed |
 | IPNUM | # Inpatient Events Assoc. w/ Condition | Constructed |
@@ -2016,18 +2019,18 @@
 | RXNUM | # Prescribed Medicines Assoc. w/ Cond. | Constructed |
 
 
-* **WEIGHTS AND VARIANCE ESTIMATION VARIABLES**
+* **Weights and variance estimation variables**
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | PERWT13F | Expenditure File Person Weight, 2013 | Constructed |
 | VARSTR | Variance Estimation Stratum, 2013 | Constructed |
 | VARPSU | Variance Estimation PSU, 2013 | Constructed |
 
 
-#### Person Round Plan files
+### Person Round Plan files
  
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | EPCPIDX | UNIQUE RECORD IDENTIFIER (EPRSIDX + DUPERSID) | CONSTRUCTED |
 | DUPERSID | PERSON IDENTIFIER (EITHER DEPENDENT OR POLICYHOLDER) | CONSTRUCTED |
@@ -2068,9 +2071,9 @@
 | NAMECHNG | HAS THERE BEEN A CHANGE IN PLAN NAME | OE09, 23, 35 |
 
 
-#### Longitudinal Data files
+### Longitudinal Data files
 
-Most variables on this file were obtained from the MEPS 2012 and 2013 Full-Year Consolidated Files (above). However, names for time dependent variables from these files were modified in order to: 1) eliminate duplicate variable names for data reflecting different time periods during the panel, and 2) standardize variable names to facilitate pooling of multiple MEPS panels for analysis. 
+*Most variables on this file were obtained from the MEPS 2012 and 2013 Full-Year Consolidated Files (above). However, names for time dependent variables from these files were modified in order to: 1) eliminate duplicate variable names for data reflecting different time periods during the panel, and 2) standardize variable names to facilitate pooling of multiple MEPS panels for analysis.*
 
 | **Type of Variable** | **Full-Year Consolidated File Variable Name Suffix** | **Longitudinal File Variable Name Suffix** | **Specific cases or examples** |
 |---|---|---|---|
@@ -2105,14 +2108,14 @@ Also, the following eight variables were constructed and included on the file to
 | **OTHER** | Not identified in any of the above analytic groups | 0=no; 1=yes |
 
 
-###	Household Component Event files 
+##	Household Component Event files 
 *Data for the calendar year on unique household-reported medical events.*
  
-#### Prescribed Medicines files
+### Prescribed Medicines files
 
 * **Survey Administration Variables**
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | DUID | Dwelling unit ID | Assigned in sampling |
 | PID | Person number | Assigned in sampling |
@@ -2126,7 +2129,7 @@ Also, the following eight variables were constructed and included on the file to
 
 * **Prescribed Medicines Events Variables**
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | RXBEGMM | Month person first used medicine | PM12OV1 | 
 | RXBEGYRX | Year person first used medicine PM12 RXNAME Medicine name (Imputed) | Imputed |
@@ -2181,7 +2184,7 @@ Also, the following eight variables were constructed and included on the file to
 
 * **Weights**
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | PERWT13F | Final person-level weight | Constructed |
 | VARSTR | Variance estimation stratum, 2013 | Constructed |
@@ -2189,11 +2192,11 @@ Also, the following eight variables were constructed and included on the file to
 
 
 
-#### Dental Visits files
+### Dental Visits files
 
 * **Survey Administration Variables** 
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | DUID | Dwelling unit ID | Assigned in sampling |
 | PID | Person number | Assigned in sampling |
@@ -2206,7 +2209,7 @@ Also, the following eight variables were constructed and included on the file to
 
 * **Dental Events Variables** 
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | DVDATEYR | Event date – year | CAPI derived |
 | DVDATEMM | Event date – month | CAPI derived |
@@ -2263,7 +2266,7 @@ Also, the following eight variables were constructed and included on the file to
 
 * **Flat Fee Variables** 
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | FFDVTYPE | Flat fee bundle | Constructed |
 | FFBEF13 | Total # of visits in FF before 2013 | FF05 |
@@ -2272,7 +2275,7 @@ Also, the following eight variables were constructed and included on the file to
 
 * **Imputed Expenditure Variables** 
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | DVSF13X | Amount paid; self/family (Imputed) | CP Section (Edited) |
 | DVMR13X | Amount paid; Medicare (Imputed) | CP Section (Edited) |
@@ -2293,14 +2296,14 @@ Also, the following eight variables were constructed and included on the file to
 
 * **Weights** 
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | PERWT13F | Expenditure File Person Weight; 2013 | Constructed |
 | VARSTR | Variance estimation stratum; 2013 | Constructed |
 | VARPSU | Variance estimation PSU; 2013 | Constructed |
 
 
-#### Other Medical Expenses files
+### Other Medical Expenses files
 
 * *Other medical events in file collected every round:* Glasses and contact lenses
 
@@ -2310,7 +2313,7 @@ and handrails); Medical equipment (such as hospital beds, lifts, monitors, speci
 
 * **Survey Administration Variables**
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | DUID | Dwelling unit ID | Assigned in sampling |
 | PID | Person number | Assigned in sampling |
@@ -2323,7 +2326,7 @@ and handrails); Medical equipment (such as hospital beds, lifts, monitors, speci
 
 * **Other Medical Events Variables**
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | OMTYPEX | Other medical expense type – edited | EV03 (edited) |
 | OMTYPE | Other medical expense type | EV03 |
@@ -2333,7 +2336,7 @@ and handrails); Medical equipment (such as hospital beds, lifts, monitors, speci
 
 * **Flat Fee Variables**
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | FFOMTYPE | Flat Fee Bundle | Constructed |
 | FFBEF13 | Total # of visits in FF before 2013 | FF05 |
@@ -2343,7 +2346,7 @@ and handrails); Medical equipment (such as hospital beds, lifts, monitors, speci
 
 * **Imputed Expenditure Variables**
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | OMSF13X | Amount paid, family (Imputed) | CP Section (Edited) |
 | OMMR13X | Amount paid, Medicare (Imputed) | CP Section (Edited) |
@@ -2365,18 +2368,18 @@ and handrails); Medical equipment (such as hospital beds, lifts, monitors, speci
 
 * **Weights** 
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | PERWT13F | Expenditure file person weight, 2013 | Constructed |
 | VARSTR | Variance estimation stratum, 2013 | Constructed |
 | VARPSU | Variance estimation PSU, 2013 | Constructed |
 
 
-#### Hospital Inpatient Stays files
+### Hospital Inpatient Stays files
  
 * **Survey Administration Variables**
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | DUID | Dwelling unit ID | Assigned in sampling |
 | PID | Person number | Assigned in sampling |
@@ -2391,7 +2394,7 @@ and handrails); Medical equipment (such as hospital beds, lifts, monitors, speci
 
 * **Characteristics of Hospital Inpatient Stays**
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | IPBEGYR | Event start date – year | CAPI derived |
 | IPBEGMM | Event start date – month | CAPI derived |
@@ -2413,7 +2416,7 @@ and handrails); Medical equipment (such as hospital beds, lifts, monitors, speci
 
 * **Flat Fee Variables**
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | FFIPTYPE | Flat Fee Bundle | Constructed |
 | FFBEF13 | Total # of visits in FF before 2013 | FF05 |
@@ -2422,7 +2425,7 @@ and handrails); Medical equipment (such as hospital beds, lifts, monitors, speci
 
 * **Imputed Total Expenditure Variables**
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | IPXP13X | Total expenditure for event (IPFXP13X+IPDXP13X) | Constructed |
 | IPTC13X | Total charge for event (IPFTC13X+IPDTC13X) | Constructed |
@@ -2430,7 +2433,7 @@ and handrails); Medical equipment (such as hospital beds, lifts, monitors, speci
 
 * **Imputed Facility Expenditure Variables**
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | IPFSF13X | Facility amount paid, self/family (Imputed) | CP Section (Edited) |
 | IPFMR13X | Facility amount paid, Medicare (Imputed) | CP Section (Edited) |
@@ -2450,7 +2453,7 @@ and handrails); Medical equipment (such as hospital beds, lifts, monitors, speci
 
 * **Imputed Separately Billing Physician Expenditure Variables**
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | IPDSF13X | Doctor amount paid, family (Imputed) | Constructed |
 | IPDMR13X | Doctor amount paid, Medicare (Imputed) | Constructed |
@@ -2471,18 +2474,18 @@ and handrails); Medical equipment (such as hospital beds, lifts, monitors, speci
 
 * **Weights** 
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | PERWT13F | Expenditure file person weight, 2013 | Constructed |
 | VARSTR | Variance estimation stratum, 2013 | Constructed |
 | VARPSU | Variance estimation PSU, 2013 | Constructed |
 
 
-#### Emergency Room Visits files
+### Emergency Room Visits files
 
 * **Survey Administration Variables**
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | DUID | Dwelling unit ID | Assigned in sampling |
 | PID | Person number | Assigned in sampling |
@@ -2497,7 +2500,7 @@ and handrails); Medical equipment (such as hospital beds, lifts, monitors, speci
 
 * **Emergency Room Visit Event Variables**
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | ERDATEYR | Event date – year | CAPI derived |
 | ERDATEMM | Event date – month | CAPI derived |
@@ -2523,7 +2526,7 @@ and handrails); Medical equipment (such as hospital beds, lifts, monitors, speci
 
 * **Flat Fee Variables**
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | FFIPTYPE | Flat Fee Bundle | Constructed |
 | FFBEF13 | Total # of visits in FF before 2013 | FF05 |
@@ -2532,7 +2535,7 @@ and handrails); Medical equipment (such as hospital beds, lifts, monitors, speci
 
 * **Imputed Total Expenditure Variables**
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | ERXP13X | Total exp for event (ERFXP13X + ERDXP13X) | Constructed |
 | ERTC13X | Total chg for event (ERFTC13X + ERDTC13X) | Constructed |
@@ -2540,7 +2543,7 @@ and handrails); Medical equipment (such as hospital beds, lifts, monitors, speci
 
 * **Imputed Facility Expenditure Variables** 
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | ERFSF13X | Facility amt pd, family (Imputed) | CP Section (Edited) |
 | ERFMR13X | Facility amt pd, Medicare (Imputed) | CP Section (Edited) |
@@ -2560,7 +2563,7 @@ and handrails); Medical equipment (such as hospital beds, lifts, monitors, speci
 
 * **Imputed Physician Expenditure Variables**
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | ERDSF13X | Doctor amount paid, family (Imputed) | Constructed |
 | ERDMR13X | Doctor amount pd, Medicare (Imputed) | Constructed |
@@ -2581,7 +2584,7 @@ and handrails); Medical equipment (such as hospital beds, lifts, monitors, speci
 
 * **Weights** 
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | PERWT13F | Expenditure file person weight, 2013 | Constructed |
 | VARSTR | Variance estimation stratum, 2013 | Constructed |
@@ -2589,11 +2592,11 @@ and handrails); Medical equipment (such as hospital beds, lifts, monitors, speci
 
 
 
-#### Outpatient Visits files
+### Outpatient Visits files
 
 * **Survey Administration Variables**
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | DUID | Dwelling unit ID | Assigned in sampling |
 | PID | Person number | Assigned in sampling |
@@ -2607,7 +2610,7 @@ and handrails); Medical equipment (such as hospital beds, lifts, monitors, speci
 
 * **Outpatient Department Visit Variables**
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | OPDATEYR | Event date – year | CAPI derived |
 | OPDATEMM | Event date – month | CAPI derived |
@@ -2638,7 +2641,7 @@ and handrails); Medical equipment (such as hospital beds, lifts, monitors, speci
 
 * **Flat Fee Variables**
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | FFOPTYPE | Flat fee bundle | Constructed |
 | FFBEF13 | Total # of visits in FF before 2013 | FF05 |
@@ -2647,7 +2650,7 @@ and handrails); Medical equipment (such as hospital beds, lifts, monitors, speci
 
 * **Imputed Expenditure Variables**
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | OPXP13X | Total expenditure for event (OPFXP13X+OPDXP13X) | Constructed |
 | OPTC13X | Total charge for event (OPFTC13X+OPDTC13X) | Constructed |
@@ -2684,18 +2687,18 @@ and handrails); Medical equipment (such as hospital beds, lifts, monitors, speci
 
 * **Weights**
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | PERWT13F | Expenditure file person weight, 2013 | Constructed |
 | VARSTR | Variance estimation stratum, 2013 | Constructed |
 | VARPSU | Variance estimation PSU, 2013 | Constructed |
 
 
-#### Office-Based Medical Provider Visits files
+### Office-Based Medical Provider Visits files
 
 * **Survey Administration Variables**
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | DUID | Dwelling unit ID | Assigned in sampling |
 | PID | Person number | Assigned in sampling |
@@ -2710,7 +2713,7 @@ and handrails); Medical equipment (such as hospital beds, lifts, monitors, speci
 
 * **Medical Provider Visits Variables**
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | OBDATEYR | Event date – year | CAPI derived |
 | OBDATEMM | Event date – month | CAPI derived |
@@ -2742,7 +2745,7 @@ and handrails); Medical equipment (such as hospital beds, lifts, monitors, speci
 
 * **Flat Fee Variables**
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | FFOBTYPE | Flat fee bundle | Constructed |
 | FFBEF13 | Total # of visits in FF before 2013 | FF05 |
@@ -2751,7 +2754,7 @@ and handrails); Medical equipment (such as hospital beds, lifts, monitors, speci
 
 * **Imputed Expenditure Variables**
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 |OBSF13X | Amount paid, self/family (imputed) | CP Section (Edited) |
 | OBMR13X | Amount paid, Medicare (imputed) | CP Section (Edited) |
@@ -2772,18 +2775,18 @@ and handrails); Medical equipment (such as hospital beds, lifts, monitors, speci
 
 * **Weights**
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | PERWT13F | Expenditure file person weight, 2013 | Constructed |
 | VARSTR | Variance estimation stratum, 2013 | Constructed |
 | VARPSU | Variance estimation PSU, 2013 | Constructed |
 
 
-#### Home Health files
+### Home Health files
 
 * **Survey Administration Variables**
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | DUID | Dwelling unit ID | Assigned in sampling |
 | PID | Person number | Assigned in sampling |
@@ -2795,7 +2798,7 @@ and handrails); Medical equipment (such as hospital beds, lifts, monitors, speci
 
 * **Home Health Events Variables**
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | HHDATEYR | Event date – year | CAPI derived  |
 | HHDATEMM | Event date – month | CAPI derived  |
@@ -2845,7 +2848,7 @@ and handrails); Medical equipment (such as hospital beds, lifts, monitors, speci
 
 * **Imputed Expenditure Variables**
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | HHSF13X | Amount paid, family (Imputed) | CP Section (Edited) |
 | HHMR13X | Amount paid, Medicare (Imputed) | CP Section (Edited) |
@@ -2866,14 +2869,14 @@ and handrails); Medical equipment (such as hospital beds, lifts, monitors, speci
 
 * **Weights**
 
-| **VARIABLE** | **LABEL** | **SOURCE** |
+| **Variable** | **Description** | **Source** |
 |--------------|-----------|------------|
 | PERWT13F | Expenditure file person weight, 2013 | Constructed |
 | VARSTR | Variance estimation stratum, 2013 | Constructed |
 | VARPSU | Variance estimation PSU, 2013 | Constructed |
 
 
-### Appendix to MEPS Event files
+## Appendix to MEPS Event files
 *This public use data set consists of two data files containing variables for linkage of the MEPS
 2013 event-level data files; i.e., the condition-event linkage file (CLNK) and PMED-event linkage file (RXLK).*
 
@@ -2901,7 +2904,7 @@ and handrails); Medical equipment (such as hospital beds, lifts, monitors, speci
 | PANEL | Constructed variable used to specify the panel number for the interview in which the condition was reported. | Panel 17 or Panel 18 | 
 
 
-###	NHEA-Aligned MEPS Projected Expenditure Data Files 
+##	NHEA-Aligned MEPS Projected Expenditure Data Files 
 *Data from the 2002 MEPS aligned with the 2002 National Health Expenditure Accounts and projected annually through 2016.*
 
 * **Variable List:**
