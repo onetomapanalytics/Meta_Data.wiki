@@ -1,4 +1,4 @@
-## [MEPS]() - Data dictionary
+## [MEPS](https://github.com/onetomapanalytics/Meta_Data/wiki/MEPS---Medical-Expenditure-Panel-Survey) - Data dictionary
 
 ##	Household Component Full-Year files 
 *Expenditure and utilization data for the calendar year from several rounds of data collection.*
@@ -2969,3 +2969,5 @@ VA - Veterans Administration/CHAMPVA OR - other private
 TR - TRICARE OU - other public
 XP - sum of payments
 TC- total charge 
+
+## [MEPS](https://github.com/onetomapanalytics/Meta_Data/wiki/MEPS---Medical-Expenditure-Panel-Survey) - Data dictionary
