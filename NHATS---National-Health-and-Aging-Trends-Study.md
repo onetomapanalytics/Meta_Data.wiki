@@ -72,7 +72,7 @@
 
 ## Data dictionary
 
-To access NAHTS data dictionary, click [here](https://github.com/onetomapanalytics/Meta_Data/wiki/NHATS---Data-dictionary)
+To access NHATS data dictionary, click [here](https://github.com/onetomapanalytics/Meta_Data/wiki/NHATS---Data-dictionary)
 
 
 ## Variable categories 
