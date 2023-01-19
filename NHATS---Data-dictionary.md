@@ -4,7 +4,7 @@ FQ - Facility Questionnaire
 IR - Interviewer Remarks
 SP - Sample person
 
-| **Section Name (Abbreviation)** | **SP’s Initial Round** | **Follow-up Round ** | **Last Month of Life** | **Concept Area** | **Brief Description of Contents** |
+| **Section Name (Abbreviation)** | **SP’s Initial Round** | **Follow-up Round** | **Last Month of Life** | **Concept Area** | **Brief Description of Contents** |
 |---|---|---|---|---|---|
 | **Interview Setup (IS)** | √ | √ | √ | Personal Factors | Self or proxy respondent; reason for proxy; SP age and gender |
 | **Residence (RE)** | √ | √ | √ brief | Environment | Physical structure of residence; address where SP lives |
