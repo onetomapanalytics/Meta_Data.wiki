@@ -52,7 +52,7 @@
 
 ## Data dictionary
 
-To access the SEER STAR data dictionary, click [here](https://github.com/onetomapanalytics/Meta_Data/wiki/SEER-STAT-data-dictionary)
+To access the SEER STAT data dictionary, click [here](https://github.com/onetomapanalytics/Meta_Data/wiki/SEER---data-dictionary)
 
 
 ## Variable categories 
