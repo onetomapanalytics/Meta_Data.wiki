@@ -1,4 +1,4 @@
-## [Lown Institute Hospital Index](link) - dictionary
+## [Lown Institute Hospital Index](https://github.com/onetomapanalytics/Meta_Data/wiki/Lown-Institute-Hospitals-Index) - dictionary
 
 **Data dictionary**
 | **Field Name              ** | **Description** |
