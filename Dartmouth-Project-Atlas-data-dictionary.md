@@ -1,4 +1,4 @@
-## [Dartmouth Project Atlas data dictionary](https://github.com/onetomapanalytics/Meta_Data/wiki/Dartmouth-Atlas-Project-data)
+## [Dartmouth Project Atlas](https://github.com/onetomapanalytics/Meta_Data/wiki/Dartmouth-Atlas-Project-data) data dictionary
 
 | **Obs** | **name** | **type** | **length** | **label** |
 |---|---|---|---|---|
