@@ -1,4 +1,4 @@
-## [CMS Open Payment]() Data dictionary
+## [CMS Open Payment](https://github.com/onetomapanalytics/Meta_Data/wiki/CMS-Open-Payments) Data dictionary
 
 ### General Payments 
 
@@ -383,3 +383,5 @@
 | Dispute_Status_for_Publication| Indicates whether the ownership or investment interest is disputed by the physician| Yes|  CHAR(3) | string | 3 |
 |Interest_Held_by_Physician_o r_an_Immediate_Family_Me mber| An indicator showing if the ownership or investment interest is held by the physician or by an immediate family member| Immediate family member | VARCHAR2(50) | string | 50 |
 | Payment_Publication_Date| The predefined date when the ownership or investment interest is scheduled to be published |06/30/2016 |DATE |Date MM/DD / YYYY| 12 |
+
+## [CMS Open Payment](https://github.com/onetomapanalytics/Meta_Data/wiki/CMS-Open-Payments) Data dictionary
