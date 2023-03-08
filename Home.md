@@ -25,6 +25,7 @@ Welcome to the Onetomap metadata wiki! Below is a list of healthcare datasets th
 * [[Lown Institute Hospitals Index]]
 * [[MBSAQIP - Metabolic and Bariatric Surgery Accreditation and Quality Improvement Program ]]
 * [[MEPS - Medical Expenditure Panel Survey]]
+* [[MIMIC-IV - Medical Information Mart for Intensive Care]]
 * [[N3C - National COVID Cohort Collaborative]]
 * [[NCDB - National Cancer Database Participant User Files]]
 * [[NHATS - National Health and Aging Trends Study]]
