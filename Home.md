@@ -9,6 +9,7 @@ Welcome to the Onetomap metadata wiki! Below is a list of healthcare datasets th
 * [[CHRR - County Health Rankings and Roadmaps]]
 * [[CMS HCRIS Hospital Cost Report]]
 * [[CMS - Hospital Compare]]
+* [[CMS Open Payments]]
 * [[CMS - Physician Compare]]
 * [[CMS Provider Utilization and Payment Data - Physician and Other Supplier Public Use Files]]
 * [[Dartmouth Atlas Project data]]
