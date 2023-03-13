@@ -10,7 +10,7 @@
 1. *Geographic location of the data collection sites* - United States
 1. *Sponsor, manager, or home institution* - American Hospital Association 
 1. *Date range* - 2013 - 2020
-1. *Geolocation data* -  hospital zip code, address, city, and state code
+1. *Geolocation data* -  hospital zip code, address, city, county, and state code
 1. *Dates* - Year
 1. *Hospital identifiers* - AHA Hospital Number, AHA Health Care System Identifier, Hospital name, and Medicare Provider ID
 1. *NPI* - Yes
