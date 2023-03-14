@@ -40,4 +40,5 @@ Welcome to the Onetomap metadata wiki! Below is a list of healthcare datasets th
 * [[STAR - Standard Transplant Analysis and Research Files]]
 * [[STS Intermacs de identified datasets]]
 * [[Texas Hospital Discharge Data]]
+* [[Vermont Uniform Hospital Discharge Data]]
 * [[WRDS - Corporate Bond Database]]
