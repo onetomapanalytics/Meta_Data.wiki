@@ -1,4 +1,4 @@
-## [Vermont Uniform Hospital Discharge Data]() - data dictionary
+## [Vermont Uniform Hospital Discharge Data](https://github.com/onetomapanalytics/Meta_Data/wiki/Vermont-Uniform-Hospital-Discharge-Data) - data dictionary
 
 ### Vermont Inpatient, Outpatient, Emergency Department and Expanded Outpatient Tables
 
