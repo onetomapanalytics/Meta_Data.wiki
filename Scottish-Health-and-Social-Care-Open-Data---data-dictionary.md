@@ -1,4 +1,4 @@
-## [Scottish Health and Social Care Open Data]() - Data dictionary
+## [Scottish Health and Social Care Open Data](https://github.com/onetomapanalytics/Meta_Data/wiki/Scottish-Health-and-Social-Care-Open-Data) - Data dictionary
 
 ## 1. Health and Care
 
