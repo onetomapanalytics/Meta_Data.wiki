@@ -35,6 +35,7 @@ Welcome to the Onetomap metadata wiki! Below is a list of healthcare datasets th
 * [[NSQIP - National Surgical Quality Improvement Program]]
 * [[NY SPARCS - Statewide Planning and Research Cooperative System]]
 * [[RAND - Hospital Data]]
+* [[Scottish Health and Social Care Open Data]]
 * [[SEER - Surveillance, Epidemiology, and End Results program]]
 * [[STAR - Standard Transplant Analysis and Research Files]]
 * [[STS Intermacs de identified datasets]]
