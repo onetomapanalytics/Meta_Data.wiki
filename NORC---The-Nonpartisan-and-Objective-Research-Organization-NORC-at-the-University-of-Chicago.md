@@ -8,7 +8,7 @@
 1. *Data source* - Survey 
 1. *Data level* - Patient level 
 1. *Geographic location of the data collection sites* - United States (the 50 states and the District of Columbia)
-1. *Sponsor, manager, or home institution* - [NORC at University of Chicago](www.norc.org)
+1. *Sponsor, manager, or home institution* - [NORC at University of Chicago](https://www.norc.org)
 1. *Date range* - 2021
 1. *Geolocation data* -  State and census region <!-- 1. *Dates* --> <!-- 1. *Hospital identifiers* --> <!-- 1. *Physician identifiers* --> <!--1. *Longitudinal tracking* - --> <!-- 1. *Financial variables* -->
 1. *Clinical areas of interest* - all 
