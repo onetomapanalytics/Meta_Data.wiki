@@ -1,4 +1,4 @@
-## [ADI Neighborhood Atlas]() - Data dictionary
+## [ADI Neighborhood Atlas](https://github.com/onetomapanalytics/Meta_Data/wiki/Area-Deprivation-Index-%28ADI%29-Neighborhood-Atlas) - Data dictionary
 
 ### Block Group ADI Files
 
