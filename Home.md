@@ -1,6 +1,7 @@
 Welcome to the Onetomap metadata wiki! Below is a list of healthcare datasets that have already been documented in our project 
 
 * [[AHA - American Hospital Association Annual Survey database]]
+* [[Area Deprivation Index (ADI) Neighborhood Atlas]]
 * [[AHRF - Area Health Resources File]]
 * [[BCSC Hormone therapy and breast cancer incidence dataset]]
 * [[BCSC Risk estimation dataset]]
