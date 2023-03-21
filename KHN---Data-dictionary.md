@@ -1,4 +1,4 @@
-## [KHN]() - Data dictionary
+## [KHN](https://github.com/onetomapanalytics/Meta_Data/wiki/KHN---Kaiser-Health-News-Data) - Data dictionary
 
 
 ### Penalties For Hospital Acquired Conditions (HAC)
