@@ -1,4 +1,4 @@
-## [HCUP SASD]() - Data dictionary
+## [HCUP SASD](https://github.com/onetomapanalytics/Meta_Data/wiki/HCUP-SASD---Healthcare-Cost-and-Utilization-Project%2C-State-Ambulatory-Surgery-Database) - Data dictionary
 
 | **Num** | **Variable name** | **Starting column of variable in ASCII file** | **Ending column of variable in ASCII file** | **Variable type** | **Variable label** |
 |---------|-------------------|-----------------------------------------------|---------------------------------------------|-------------------|--------------------|
