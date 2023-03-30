@@ -16,6 +16,7 @@ Welcome to the Onetomap metadata wiki! Below is a list of healthcare datasets th
 * [[CMS Provider Utilization and Payment Data - Physician and Other Supplier Public Use Files]]
 * [[Dartmouth Atlas Project data]]
 * [[EIG DCI - Economic Innovation Group Distressed Communities Index Data]]
+* [[Feeding America datasets]]
 * [[FL AHCA - Florida Agency for Healthcare Administration database]]
 * [[HCUP KID   Healthcare Cost and Utilization Project, Kids Inpatient Database]]
 * [[HCUP NIS - Healthcare Cost and Utilization Project, National (Nationwide) Inpatient Sample]]
