@@ -1,4 +1,4 @@
-## [AMGA Medical Group Compensation & Productivity]() - Data dictionary
+## [AMGA Medical Group Compensation & Productivity](https://github.com/onetomapanalytics/Meta_Data/wiki/AMGA-Medical-Group-Compensation-and-Productivity) - Data dictionary
 
 | **Variable**   | **Type** |
 |----------------|----------|
