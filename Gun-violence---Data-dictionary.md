@@ -1,4 +1,4 @@
-## [Gun violence]() - Data dictionary
+## [Gun violence](https://github.com/onetomapanalytics/Meta_Data/wiki/Gun-Violence-Archive) - Data dictionary
 
 |  **Variable**  |   |
 |----------------|---|
