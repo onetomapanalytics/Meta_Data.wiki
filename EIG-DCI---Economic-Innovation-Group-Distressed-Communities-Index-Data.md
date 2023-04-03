@@ -33,7 +33,7 @@ boosting, k-nearest-neighbor classification, and XGBoost tree models ([13](https
 
 ## Data dictionary
 
-To access the data dictionary, click [here](https://github.com/onetomapanalytics/Meta_Data/wiki/DCI---Data-dictionary)
+To access the data dictionary, click [here](https://github.com/onetomapanalytics/Meta_Data/wiki/EIG-DCI---Data-dictionary)
 
 
 ## Variable categories 
