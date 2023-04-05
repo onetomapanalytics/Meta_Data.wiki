@@ -182,8 +182,10 @@ fac_region
 The Facility Region is a number assigned to health care facilities to indicate the facility’s
 location by AHCA district (Florida Local Health Council Districts), as defined in 408.
 (5), Florida Statutes (See attached description of Facility Regions).
-9. Facility County
 ```
+
+9. Facility County
+
 ```
 fac_county
 ```
@@ -271,14 +273,8 @@ entry.
 (NOTE: The data element is effective first quarter 2010 .)
 ```
 
-#### DATA ELEMENT / FILE
+15. Patient Discharge Status
 
-#### COLUMN HEADING DESCRIPTION^
-
-```
-15. Patient Discharge
-Status
-```
 ```
 dischstat
 ```
@@ -310,9 +306,10 @@ elsewhere in this code list.
 (NOTE: Discharge status 21 is effective first quarter 2011.)
 (NOTE: Discharge status 64, 66 and 70 are acceptable reporting codes effective with first quarter
 2010.)
-16. Length of Stay
-(LOS)
 ```
+
+16. Length of Stay (LOS)
+
 ```
 losdays
 ```
@@ -321,8 +318,8 @@ Represents the number of days elapsed from the admission date to the discharge d
 patient discharged on the same day admitted will have a length of stay of zero (0).
 (a calculated field)
 ```
-17. Priority of
-Admission
+
+17. Priority of Admission
 
 ```
 adm_prior
@@ -341,14 +338,11 @@ Admission Code.
 5 – Trauma – A patient treated as a trauma patient with or without trauma activation at a
 State of Florida designated trauma center.
 (NOTE: T itled “Type of Admission” prior to 2010.)
-(NOTE: Type of Admission 5, was previously designated as “Other” for quarters prior to first quarter
-```
-_2006. Type of Admission,” Other”, was defined as type of admission is unknown or cannot be_
+(NOTE: Type of Admission 5, was previously designated as “Other” for quarters prior to first quarter_2006. Type of Admission,” Other”, was defined as type of admission is unknown or cannot be_
 determined.)
+```
 
-18. Source or Point of
-Origin for
-Admission
+18. Source or Point of Origin for Admission
 
 ```
 admsrc
@@ -364,7 +358,6 @@ or physician’s office
 an acute care facility where the patient was an inpatient. Transfer must be from a different
 hospital. Excludes transfers from hospital inpatients in the same facility.
 05 – Transfer from a Skilled Nursing Facility (SNF) or Intermediate Care Facility (ICF)
-```
 - The patient was admitted to this facility from a SNF or ICF where the patient was a
 resident.
 06 **–** Transfer from another health care facility – The patient was admitted to this facility
@@ -395,6 +388,7 @@ _2006. Admission Source “Other”_ was defined as means by which the patient w
 hospital is not available or is unknown. Prior to first quarter 2010, newborn codes were: 10 Normal
 Delivery; 11 Premature Delivery, 12 Sick Baby, 13 Extramural Birth (outside this hospital) and 14
 Other)
+```
 
 19. Condition Code
 
@@ -422,10 +416,9 @@ edhr_arr
 A two digit code identifying the hour on a 24-hour clock during which the patient’s
 registration in the emergency department occurred. A required entry.
 99 – used when patient is not admitted through the emergency department.
-```
-#### AM HOURS PM HOURS
 
-```
+AM HOURS PM HOURS
+
 00 – 12:00 midnight to 12:59:59 12 – 12:00 noon to 12:59:
 01 – 01:00 to 01:59:59 13 – 01:00 to 01:59:
 02 – 02:00 to 02:59:59 14 – 02:00 to 02:59:
@@ -440,6 +433,7 @@ registration in the emergency department occurred. A required entry.
 11 – 11:00 to 11:59:59 23 – 11:00 to 11:59:
 99 –^ Unknown^
 ```
+
 21. Inpatient
 Admission Time
 
@@ -450,10 +444,9 @@ adm_time
 A two digit code identifying the hour on a 24-hour clock during which the patient’s initial
 admission to the hospital occurred. A required entry.
 (NOTE: The data element is effective first quarter 2010.)
-```
-#### AM HOURS PM HOURS
 
-```
+AM HOURS PM HOURS
+
 00 – 12:00 midnight to 12:59:59 12 – 12:00 noon to 12:59:
 01 – 01:00 to 01:59:59 13 – 01:00 to 01:59:
 02 – 02:00 to 02:59:59 14 – 02:00 to 02:59:
@@ -478,10 +471,9 @@ dis_time
 A two digit code identifying the hour on a 24-hour clock during which the patient was
 discharged from the discharging hospital. A required entry.
 (NOTE: The data element is effective first quarter 2010.)
-```
-#### AM HOURS PM HOURS
 
-```
+AM HOURS PM HOURS
+
 00 – 12:00 midnight to 12:59:59 12 – 12:00 noon to 12:59:
 01 – 01:00 to 01:59:59 13 – 01:00 to 01:59:
 02 – 02:00 to 02:59:59 14 – 02:00 to 02:59:
@@ -496,6 +488,7 @@ discharged from the discharging hospital. A required entry.
 11 – 11:00 to 11:59:59 23 – 11:00 to 11:59:
 99 –^ Unknown^
 ```
+
 23. Principal Payer
 
 ```
@@ -642,8 +635,7 @@ the third and fourth digit.)
 Code
 
 ```
-othdiag1 -
-othdiag
+othdiag1 - othdiag
 ```
 ```
 A code representing a condition that is related to the services provided during the
@@ -687,11 +679,8 @@ entry.)
 33. Present on
 Admission
 Indicator for Other
-Diagnosis
+Diagnosis Code
 
-```
-Code
-```
 ```
 poa1 - poa
 ```
@@ -749,8 +738,7 @@ admission.
 W – Clinically Undetermined – Provider is unable to clinically determine whether the
 condition was present on admission or not.
 E or 1 – Exempt – The condition is exempt from POA reporting.
-```
-```
+
 ( NOTE: Titled “Present on Admission Indicator for External Cause of Injury” prior to October 2015.)
 ```
 36. Principal
@@ -819,8 +807,7 @@ procedure is performed or when unable to compute days.
 Procedures
 
 ```
-daysproc1-
-daysproc
+daysproc1-daysproc
 ```
 ```
 Represents the number of days elapsed from the admission date to the other procedure(s)
@@ -830,12 +817,10 @@ zeros if the procedure is performed on the admission date. (a calculated field)
 998 – The number of days to procedure is equal to or greater than 998 days.
 (NOTE: Beginning first quarter 2006, the Days To Other Procedure was collected. A blank (null
 value) is reported when no procedure is performed or when unable to compute days.)
-REVENUE
-CHARGES
 ```
-```
-(Listed below)
-```
+
+### REVENUE and CHARGES (Listed below)
+
 ```
 Indicates total charges by specific revenue code groups. A required entry. Revenue
 charges are reported in dollars to the nearest whole dollar numerically without dollar signs
@@ -918,10 +903,7 @@ ccuchgs
 ```
 ```
 Routine service charges for medical care provided to patients with coronary illness that
-```
-## require a more intensive level of care than is rendered in the general medical unit. Includes
-
-```
+require a more intensive level of care than is rendered in the general medical unit. Includes
 Revenue Codes 210 through 219 as used in the UB-04.
 ```
 47. Pharmacy
@@ -1042,8 +1024,9 @@ was reported separately and Codes 440 through 449 was included in Other Charges.
 56. Occupational
 Therapy
 
-## occupchgs
-
+```
+occupchgs
+```
 ```
 Report charges for physical, occupational or speech therapy. Includes Revenue Codes
 430 through 439 as used in the UB-04. (NOTE: Prior to first quarter 2010, Physical Therapy,
@@ -1057,8 +1040,9 @@ or Language
 Pathology
 Charges
 
-## speechgs
-
+```
+speechgs
+```
 ```
 Charges for speech therapy or language pathology therapy for revenue code 440 through
 449 as used in the UB-04.(NOTE: Prior to first quarter 2010, Physical Therapy, Speech Therapy
@@ -1067,7 +1051,9 @@ and Occupational Therapy were combined in “Physical and Occupational Therapy C
 58. Comp Rehab
     Charges
 
-## comprehabchgs
+```
+comprehabchgs
+```
 
 ```
 Charges for comprehensive rehabilitation charges for revenue codes 0118, 0128, 0138,
@@ -1176,12 +1162,8 @@ whole dollar, without dollar signs or commas. (NOTE: Prior to first quarter 2010
 was equal to the sum of all revenue charges plus or minus ten (10) dollars.)
 ```
 
-```
-68. Attending
-Practitioner
-Identification
-Number
-```
+68. Attending Practitioner Identification Number
+
 ```
 atten_phyid
 ```
@@ -1196,12 +1178,11 @@ obtain a NPI number.
 (NOTE: Unique physician identification numbers (UPIN) were accepted in this field through fourth
 quarter 1996. Attending physician ID data is available beginning with first quarter 1992. The
 attending physician ID field for quarters prior to first quarter 1992 is space filled.)
-69. Attending
-Practitioner
-National Provider
-Identification
-(NPI)
 ```
+
+69. Attending Practitioner National Provider
+Identification (NPI)
+
 ```
 atten_phynpi
 ```
@@ -1213,13 +1194,13 @@ or its territories upon mandated HIPAA NPI implementation date.
 obtain a NPI number.
 (NOTE: The data element is effective first quarter 2010.)
 ```
-```
+
 70. Operating or
 Performing
 Practitioner
 Identification
 Number
-```
+
 ```
 oper_phyid
 ```
@@ -1234,13 +1215,15 @@ obtain a NPI number.
 (NOTE: Unique physician identification numbers (UPIN) were accepted in this field through fourth
 quarter 1996. Operating physician ID data is available beginning with first quarter 1992.The operating
 physician ID field for quarter’s prior to first quarter 1992 is space filled.)
+```
+
 71. Operating or
 Performing
 Practitioner
 National Provider
 Identification
 (NPI)
-```
+
 ```
 oper_phynpi
 ```
@@ -1253,13 +1236,13 @@ HIPAA NPI implementation date.
 obtain a NPI number.
 (NOTE: The data element is effective first quarter 2010.)
 ```
-```
+
 72. Other Operating
 or Performing
 Practitioner
 Identification
 Number
-```
+
 ```
 othoper_phyid
 ```
@@ -1274,6 +1257,7 @@ obtain an NPI number.
 (NO TE: Prior to first quarter 2010, this was titled “Other Operating or Performing Physician”.)
 (NOTE: Other Operating or Performing Physician ID data is available beginning first quarter 2006.)
 ```
+
 73. Other Operating or Performing Practitioner National Provider Identification (NPI)
 
 ```
