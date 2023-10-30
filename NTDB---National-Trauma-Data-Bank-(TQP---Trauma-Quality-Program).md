@@ -49,7 +49,7 @@
 
 ## Data dictionary
 
-To access the data dictionary, click [here](https://github.com/onetomapanalytics/Meta_Data/wiki/NTDB---data-dictionary)
+To access the data dictionary, click [here](https://github.com/onetomapanalytics/Meta_Data/wiki/NTDB----Data-dictionary)
 
 
 ## Variable categories 
