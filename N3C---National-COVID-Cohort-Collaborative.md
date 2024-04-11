@@ -61,7 +61,7 @@ To access the N3C data dictionary, click [here](https://github.com/onetomapanaly
 
 ## Linkage to other datasets
 
-- Linkages can be established for any dataset that might have environmental or Social Determinants of Health (SDoH) information.
+- Linkages can be established for any dataset that might have Zipcode information.
 
 
 <!-- ## Missing data patterns
