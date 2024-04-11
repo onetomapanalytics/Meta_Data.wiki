@@ -7,7 +7,7 @@
 1. *Dataset type* - Longitudinal    
 1. *Data source* - Electronic Health Records (EHR) 
 1. *Data level* - Patient level  
-1. *Geographic location of the data collection sites* - United States (more than [75 institutions](https://ncats.nih.gov/n3c/resources/data-contribution/data-transfer-agreement-signatories) around the country)
+1. *Geographic location of the data collection sites* - United States (more than [83 institutions](https://ncats.nih.gov/n3c/resources/data-contribution/data-transfer-agreement-signatories) around the country)
 1. *Sponsor, manager, or home institution* - National Center for Advancing Translational Sciences (NCATS), National Institutes of Health (NIH)
 1. *Date range* - Jan 1, 2018 to most recent data partner extraction date
 1. *Geolocation data* - Zip codes for patients available under the limited dataset
@@ -16,7 +16,7 @@
 1. *Physician identifiers* - Synthetic provider ID
 1. *Longitudinal tracking* - Track patients within and across participating hospitals on the inpatient, outpatient, ED, and office levels. Track providers across 45 hospitals that currently provide the provider ID and hospitals using the occurrences (e.g., visit, procedure) and the above-mentioned IDs  <!-- 1. *Financial variables* - --> 
 1. *Clinical areas of interest* - all 
-1. *Number of records* -  N3C contains information on approximately 15.5 million anonymized persons as of [Sep 8th, 2022](https://covid.cd2h.org/dashboard/exploration;jsessionid=81E2AEC899472FB15B7BF50F232E28EF#publications). The Enclave has 18.1 billion total rows (Sep 2022) containing more than 6 million COVID+ cases, 1.6 billion clinical observations, 8.5 billion lab results, 2.8 billion medication records, 849.4 million procedures, and 916.0 million visits 
+1. *Number of records* -  N3C contains information on approximately 22.3 million anonymized persons as of [Sep 8th, 2022](https://covid.cd2h.org/dashboard/exploration;jsessionid=81E2AEC899472FB15B7BF50F232E28EF#publications). The Enclave has 32.3 billion total rows containing more than 8.5 million COVID+ cases, 3.2 billion clinical observations, 15.6 billion lab results, 5.1 billion medication records, 1.2 billion procedures, and 1.7 billion visits (April 4th, 2024)
 1. *Variables that are uniquely present in this dataset* - COVID variables, inpatient medications, drugs in general, labs, zip codes and dates for patients in the limited dataset, and connection among inpatient, outpatient, ED, and office data 
 1. *Database caveats and limitations* - (1) Hospitals cannot be identified, as defined by the Data Use Agreement (DUA); (2) it is restricted to patients who have undergone a COVID test; (3) all instances of a condition or procedure might be mapped to different OMOP-CDM concepts; and (4) lab results values are not necessarily consistent across hospitals.
 1. *Other* - There are three levels of data available for analysis, each one with specific eligible user and access requirements: limited (patient data retain PHI such as dates and zip codes), de-identified (PHI are changed to protect patients' privacy), and synthetic (data derived from the limited dataset that statistically resemble patient information but are not real patient data) datasets. 
