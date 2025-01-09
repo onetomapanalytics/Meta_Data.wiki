@@ -44,7 +44,7 @@ Administrative Contractor (MAC) are not included. (2) The data may not represent
 
 ## Data dictionary
 
-[Link to the dictionary](https://github.com/onetomapanalytics/Meta_Data/wiki/CMS-Physician-and-Other-Supplier-Public-Use-File---Data-dictionary)
+[Link to the dictionary](https://github.com/onetomapanalytics/Meta_Data/wiki/CMS-Provider-Utilization-and-Payment-Data---Physician-and-Other-Supplier-Public-Use-File---Data-dictionary)
 
 
 ## Variable categories 
